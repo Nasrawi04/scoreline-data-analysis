@@ -1088,6 +1088,13 @@ season,home,away,side,player,minute,kind
 2026-27,Aston Villa,Fulham,Fulham,Zion Suzuki,64,own goal
 2026-27,Aston Villa,Leeds United,Aston Villa,Nicolas Jackson,16,
 2026-27,Aston Villa,Leeds United,Aston Villa,"Ilia Gruev (footballer, born 2000)",28,own goal
+2026-27,Aston Villa,Liverpool,Aston Villa,Pau Torres,21,
+2026-27,Aston Villa,Liverpool,Aston Villa,John McGinn,26,penalty
+2026-27,Aston Villa,Liverpool,Liverpool,Trey Nyoni,45+8,
+2026-27,Aston Villa,Liverpool,Liverpool,Alexis Mac Allister,62,
+2026-27,Aston Villa,Liverpool,Liverpool,Federico Chiesa,71,
+2026-27,Aston Villa,Liverpool,Liverpool,Lewis Koumas,87,
+2026-27,Aston Villa,Liverpool,Liverpool,Florian Wirtz,89,
 2026-27,Aston Villa,Manchester City,Aston Villa,Nicolas Jackson,6,
 2026-27,Aston Villa,Manchester City,Aston Villa,Nicolas Jackson,60,
 2026-27,Aston Villa,Manchester City,Manchester City,Erling Haaland,52,
@@ -1201,6 +1208,10 @@ season,home,away,side,player,minute,kind
 2026-27,Coventry City,Aston Villa,Aston Villa,Johan Manzambi,18,
 2026-27,Coventry City,Aston Villa,Aston Villa,"Alysson (footballer, born 2006)",78,
 2026-27,Coventry City,Aston Villa,Aston Villa,"Alysson (footballer, born 2006)",80,
+2026-27,Coventry City,Brentford,Coventry City,Jack Rudoni,27,
+2026-27,Coventry City,Brentford,Brentford,Jaidon Anthony,5,
+2026-27,Coventry City,Brentford,Brentford,Igor Thiago,45,penalty
+2026-27,Coventry City,Brentford,Brentford,"Fábio Carvalho (footballer, born 2002)",87,
 2026-27,Coventry City,Brighton & Hove Albion,Brighton & Hove Albion,Charalampos Kostoulas,35,
 2026-27,Coventry City,Brighton & Hove Albion,Brighton & Hove Albion,Malick Yalcouyé,51,
 2026-27,Coventry City,Brighton & Hove Albion,Brighton & Hove Albion,Pascal Groß,70,penalty
@@ -1230,6 +1241,8 @@ season,home,away,side,player,minute,kind
 2026-27,Coventry City,Sunderland,Sunderland,Enzo Le Fée,67,penalty
 2026-27,Crystal Palace,Arsenal,Crystal Palace,Axel Disasi,80,
 2026-27,Crystal Palace,Arsenal,Arsenal,Kai Havertz,71,
+2026-27,Crystal Palace,Bournemouth,Bournemouth,David Brooks (footballer),72,
+2026-27,Crystal Palace,Bournemouth,Bournemouth,Justin Kluivert,90+2,penalty
 2026-27,Crystal Palace,Hull City,Crystal Palace,Jørgen Strand Larsen,90,
 2026-27,Crystal Palace,Hull City,Crystal Palace,Adam Wharton,90+5,
 2026-27,Crystal Palace,Hull City,Hull City,Oli McBurnie,38,
@@ -1279,6 +1292,9 @@ season,home,away,side,player,minute,kind
 2026-27,Everton,Manchester United,Manchester United,Benjamin Šeško,88,
 2026-27,Everton,Sunderland,Sunderland,Nilson Angulo,41,
 2026-27,Everton,Sunderland,Sunderland,Noah Sadiki,70,
+2026-27,Fulham,Arsenal,Fulham,Calvin Bassey,12,
+2026-27,Fulham,Arsenal,Arsenal,Piero Hincapié,20,
+2026-27,Fulham,Arsenal,Arsenal,Christos Tzolis,41,
 2026-27,Fulham,Bournemouth,Fulham,Rodrigo Muniz (Brazilian footballer),28,penalty
 2026-27,Fulham,Bournemouth,Bournemouth,Marcus Tavernier,21,
 2026-27,Fulham,Bournemouth,Bournemouth,Justin Kluivert,62,
@@ -1335,6 +1351,10 @@ season,home,away,side,player,minute,kind
 2026-27,Ipswich Town,Bournemouth,Ipswich Town,"Jack Clarke (footballer, born 2000)",73,penalty
 2026-27,Ipswich Town,Bournemouth,Bournemouth,"Evanilson (footballer, born 1999)",5,
 2026-27,Ipswich Town,Bournemouth,Bournemouth,Leif Davis,46,own goal
+2026-27,Ipswich Town,Chelsea,Chelsea,Moisés Caicedo,37,
+2026-27,Ipswich Town,Chelsea,Chelsea,Moisés Caicedo,50,
+2026-27,Ipswich Town,Chelsea,Chelsea,Morgan Rogers,79,
+2026-27,Ipswich Town,Chelsea,Chelsea,"João Pedro (footballer, born 2001)",83,
 2026-27,Ipswich Town,Fulham,Ipswich Town,Abdoul Ouattara,88,
 2026-27,Ipswich Town,Fulham,Ipswich Town,Dara O'Shea,90+2,
 2026-27,Ipswich Town,Fulham,Fulham,Ryan Sessegnon,55,
@@ -1447,6 +1467,8 @@ season,home,away,side,player,minute,kind
 2026-27,Manchester United,Manchester City,Manchester City,Erling Haaland,60,
 2026-27,Manchester United,Nottingham Forest,Manchester United,Youri Tielemans,47,
 2026-27,Manchester United,Nottingham Forest,Manchester United,Marcus Rashford,51,
+2026-27,Manchester United,Sunderland,Manchester United,Marcus Rashford,2,
+2026-27,Manchester United,Sunderland,Manchester United,Bruno Fernandes,67,
 2026-27,Manchester United,Tottenham Hotspur,Manchester United,Bryan Mbeumo,73,
 2026-27,Manchester United,Tottenham Hotspur,Tottenham Hotspur,Dominic Solanke,90+2,
 2026-27,Newcastle United,Arsenal,Newcastle United,Harvey Barnes,49,
@@ -1472,6 +1494,10 @@ season,home,away,side,player,minute,kind
 2026-27,Newcastle United,Manchester United,Newcastle United,Harvey Barnes,30,
 2026-27,Newcastle United,Manchester United,Newcastle United,Harvey Barnes,85,
 2026-27,Newcastle United,Manchester United,Manchester United,Luke Shaw,88,
+2026-27,Newcastle United,Nottingham Forest,Newcastle United,Harvey Barnes,10,
+2026-27,Newcastle United,Nottingham Forest,Newcastle United,Harvey Barnes,20,
+2026-27,Newcastle United,Nottingham Forest,Nottingham Forest,Liam Delap,49,
+2026-27,Newcastle United,Nottingham Forest,Nottingham Forest,Morgan Gibbs-White,62,
 2026-27,Newcastle United,Sunderland,Sunderland,Trai Hume,45+5,penalty
 2026-27,Nottingham Forest,Arsenal,Arsenal,Noni Madueke,80,
 2026-27,Nottingham Forest,Chelsea,Nottingham Forest,"Igor Jesus (footballer, born 2001)",5,
