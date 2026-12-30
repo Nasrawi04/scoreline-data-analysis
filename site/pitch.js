@@ -1,6 +1,6 @@
 // The opening scene: 1,000 simulated matches, one ball each, dropped onto the score it ended with. Drag to turn it.
 function pitch(canvas, reduced) {
-  const ctx = canvas.getContext("2d"), N = 1000, M = 6, GAP = .235, SIDE = 3, HOME = "#ffcf3f", AWAY = "#62c3ff", DRAW = "#c3d0c6";
+  const ctx = canvas.getContext("2d"), N = 1000, M = 6, GAP = .235, SIDE = 3, HOME = "#ffcf3f", AWAY = "#62c3ff", DRAW = "#c2c9d6";
   const ball = color => { const c = document.createElement("canvas"); c.width = c.height = 48; const x = c.getContext("2d"), g = x.createRadialGradient(18, 15, 2, 24, 24, 23); g.addColorStop(0, "#fff"); g.addColorStop(.28, color); g.addColorStop(1, d3.color(color).darker(1.7)); x.fillStyle = g; x.beginPath(); x.arc(24, 24, 22.5, 0, 7); x.fill(); return c; };
   const sprite = [ball(HOME), ball(DRAW), ball(AWAY)], balls = d3.range(N).map(i => ({ i, cell: -1, x: 0, y: 12, z: 0, side: 1 }));
   let W, H, D, S, cx, cy, turn = 0, pull = 0, mx = 0, seen = true, busy = 0, names = ["Home", "Away"], top = [], raf = 0, ct, st, cp, sp, swing = 0;
@@ -17,9 +17,9 @@ function pitch(canvas, reduced) {
   const line = pts => { ctx.beginPath(); pts.forEach((p, i) => { const q = project(...p); i ? ctx.lineTo(q[0], q[1]) : ctx.moveTo(q[0], q[1]); }); };
   function floor() {
     for (let i = 0; i < M; i++) { line([[i, 0, 0], [i + 1, 0, 0], [i + 1, 0, M], [i, 0, M]]); ctx.closePath(); ctx.fillStyle = i % 2 ? "#17402c" : "#1b4a33"; ctx.fill(); }
-    const glow = project(M / 2, 0, M / 2), g = ctx.createRadialGradient(glow[0], glow[1], 0, glow[0], glow[1], S * 4.6); g.addColorStop(0, "#4ea87433"); g.addColorStop(1, "#08130e99"); line([[0, 0, 0], [M, 0, 0], [M, 0, M], [0, 0, M]]); ctx.closePath(); ctx.fillStyle = g; ctx.fill();
+    const glow = project(M / 2, 0, M / 2), g = ctx.createRadialGradient(glow[0], glow[1], 0, glow[0], glow[1], S * 4.6); g.addColorStop(0, "#4ea87433"); g.addColorStop(1, "#0e172a99"); line([[0, 0, 0], [M, 0, 0], [M, 0, M], [0, 0, M]]); ctx.closePath(); ctx.fillStyle = g; ctx.fill();
     ctx.strokeStyle = "#ffffff2e"; ctx.lineWidth = 1; for (let i = 1; i < M; i++) { line([[i, 0, 0], [i, 0, M]]); ctx.stroke(); line([[0, 0, i], [M, 0, i]]); ctx.stroke(); }
-    ctx.strokeStyle = "#f2f5eacc"; ctx.lineWidth = 1.6; line([[0, 0, 0], [M, 0, 0], [M, 0, M], [0, 0, M]]); ctx.closePath(); ctx.stroke(); line([[0, 0, 0], [M, 0, M]]); ctx.setLineDash([5, 6]); ctx.stroke(); ctx.setLineDash([]);
+    ctx.strokeStyle = "#ffffffcc"; ctx.lineWidth = 1.6; line([[0, 0, 0], [M, 0, 0], [M, 0, M], [0, 0, M]]); ctx.closePath(); ctx.stroke(); line([[0, 0, 0], [M, 0, M]]); ctx.setLineDash([5, 6]); ctx.stroke(); ctx.setLineDash([]);
     ctx.textAlign = "center"; ctx.textBaseline = "middle"; const small = Math.max(13, S * .3);
     for (let i = 0; i < M; i++) { const n = i === M - 1 ? "5+" : i, a = project(i + .5, 0, M + .42), b = project(M + .42, 0, i + .5); ctx.font = `700 ${small}px Sofia, sans-serif`; ctx.fillStyle = HOME; ctx.fillText(n, a[0], a[1]); ctx.fillStyle = AWAY; ctx.fillText(n, b[0], b[1]); }
     ctx.font = `600 ${Math.max(13, S * .27)}px Sofia, sans-serif`;
@@ -37,7 +37,7 @@ function pitch(canvas, reduced) {
     list.sort((p, q) => p[0] - q[0]); const r = GAP * .54 * S; for (const p of list) { const k = r * p[3]; ctx.drawImage(sprite[p[4]], p[1] - k, p[2] - k, 2 * k, 2 * k); }
     const show = Math.max(0, Math.min(1, (now - busy + 300) / 300)); if (!show) return;
     ctx.globalAlpha = show; ctx.textAlign = "center";
-    top.forEach((t, n) => { const p = project(t.i + .5, t.high + .3, t.j + .5), big = Math.max(n ? 17 : 22, S * (n ? .42 : .66)); ctx.lineJoin = "round"; ctx.lineWidth = 5; ctx.strokeStyle = "#08130e"; ctx.fillStyle = "#f2f5ea"; ctx.font = `800 ${big}px SofiaXC, sans-serif`; const text = `${t.i}-${t.j}  ${(t.p * 100).toFixed(n ? 0 : 1)}%`; ctx.strokeText(text, p[0], p[1] - big * .5); ctx.fillText(text, p[0], p[1] - big * .5); });
+    top.forEach((t, n) => { const p = project(t.i + .5, t.high + .3, t.j + .5), big = Math.max(n ? 17 : 22, S * (n ? .42 : .66)); ctx.lineJoin = "round"; ctx.lineWidth = 5; ctx.strokeStyle = "#0e172a"; ctx.fillStyle = "#ffffff"; ctx.font = `800 ${big}px SofiaXC, sans-serif`; const text = `${t.i}-${t.j}  ${(t.p * 100).toFixed(n ? 0 : 1)}%`; ctx.strokeText(text, p[0], p[1] - big * .5); ctx.fillText(text, p[0], p[1] - big * .5); });
     ctx.globalAlpha = 1;
   }
   let last = 0;

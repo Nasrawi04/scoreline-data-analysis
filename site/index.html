@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Scoreline: Premier League Predictor | Data analysis project</title>
 <meta name="description" content="A data project that predicts any Premier League match: who wins, the likely scores, each half and who might score. Then it shows how often it was right.">
-<meta name="theme-color" content="#07100c">
+<meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://nasrawi04.github.io/scoreline-data-analysis/">
 <meta property="og:title" content="Scoreline: Premier League Predictor | Data analysis project">
 <meta property="og:description" content="Pick any two Premier League clubs. See who is likely to win, the likely scores, each half and who might score.">
@@ -19,15 +19,18 @@
 <link rel="preload" href="vendor/sofia.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="vendor/sofia-xc.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<script>try { document.documentElement.dataset.theme = localStorage.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"); } catch { document.documentElement.dataset.theme = "light"; }</script>
 </head>
 <body>
 <a class="skip" href="#view">Skip to the content</a>
+<header id="bar"></header>
 <nav id="nav" aria-label="Main"></nav>
 <main id="view" tabindex="-1"><p>Loading the matches…</p></main>
 <noscript><p style="padding:24px">Scoreline predicts Premier League matches with a model that runs on this page, so it needs JavaScript. You can read about the project <a href="https://github.com/Nasrawi04/scoreline-data-analysis">on GitHub</a>.</p></noscript>
 <script src="vendor/d3.min.js"></script>
 <script src="vendor/gsap.min.js"></script>
 <script src="engine.js"></script>
+<script src="drop.js"></script>
 <script src="pitch.js"></script>
 <script src="picture.js"></script>
 <script src="app.js" type="module"></script>
