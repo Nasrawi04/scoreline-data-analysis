@@ -14,7 +14,7 @@ A data analysis project with Python, a Poisson model, machine learning and D3. I
 ## The website
 **[Open it](https://nasrawi04.github.io/scoreline-data-analysis/)**
 
-![The match centre for Ipswich v Chelsea, with one simulated match](docs/site-match.jpg)
+![The picture you can share for a match: Arsenal v Ipswich, predicted 3-1, with the chances underneath](docs/site-match.jpg)
 
 - **Matches:** every fixture of the season. Each has the chance of a win or draw, each half, every score, who scores first, form and past meetings. Play one made-up match, or save the prediction as a picture.
 - **Table, teams, players and stats:** worked out from every result and goal of the season.
