@@ -19,7 +19,8 @@ A data analysis project with Python, a Poisson model, machine learning and D3. I
 - **Matches:** every fixture of the season. Each has the chance of a win or draw, each half, every score, who scores first, form and past meetings. Play one made-up match, or save the prediction as a picture.
 - **Table, teams, players and stats:** worked out from every result and goal of the season.
 - **Line-ups:** set who starts when they come out, and the scorer chances change.
-- **Accuracy:** every prediction is saved before kick-off and set against what happened.
+- **My team:** pick a club and the home page always shows its next match, place and form.
+- **Accuracy:** every prediction is saved before kick-off. A live score since 30 December 2026 counts how many results, exact scores and first goals it got right.
 
 The page does the prediction maths itself. `src/check_engine.js` checks that it agrees with Python on all 380 possible matches.
 
