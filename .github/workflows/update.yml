@@ -1,0 +1,45 @@
+# Twice a day: get new results, save predictions, publish the site. If a step fails, the site stays as it was and GitHub sends an email.
+name: Update Scoreline
+on:
+  schedule:
+    - cron: "17 5 * * *"
+    - cron: "17 9 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: scoreline
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.site.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        if: github.event_name != 'push'
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Get results and predict
+        if: github.event_name != 'push'
+        run: pip install -q -r requirements.txt && python src/update.py
+      - name: Save what changed
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add predictions data/processed site/data
+          git diff --cached --quiet -- predictions data/processed || { git commit -qm "Daily update" && git push; }
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - uses: actions/deploy-pages@v5
+        id: site

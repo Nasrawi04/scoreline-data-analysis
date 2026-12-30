@@ -1,0 +1,47 @@
+{
+ "typical": {
+  "DF": 0.0423,
+  "FW": 0.2693,
+  "GK": 0.0,
+  "MF": 0.1211
+ },
+ "left_out": [],
+ "chosen": {
+  "worth": 16,
+  "last": 0.75
+ },
+ "losses": {
+  "position only": 1.1051,
+  "his own goals only": 2.1684,
+  "mine": 1.0455
+ },
+ "players": 419,
+ "goals": 223,
+ "groups": [
+  {
+   "played": 430.0,
+   "said": 12.9,
+   "real": 16
+  },
+  {
+   "played": 397.0,
+   "said": 29.9,
+   "real": 19
+  },
+  {
+   "played": 383.4,
+   "said": 55.0,
+   "real": 62
+  },
+  {
+   "played": 328.7,
+   "said": 85.0,
+   "real": 97
+  },
+  {
+   "played": 65.5,
+   "said": 28.8,
+   "real": 29
+  }
+ ]
+}

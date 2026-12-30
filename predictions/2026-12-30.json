@@ -1,0 +1,941 @@
+{
+ "made": "2026-12-30T13:16:37+00:00",
+ "data_to": "2026-12-29",
+ "first_half_share": 0.45,
+ "matches": [
+  {
+   "home": "Aston Villa",
+   "away": "Liverpool",
+   "expected_goals": [
+    1.56,
+    1.49
+   ],
+   "likely_scores": [
+    [
+     "1-1",
+     0.115
+    ],
+    [
+     "2-1",
+     0.086
+    ],
+    [
+     "1-2",
+     0.082
+    ],
+    [
+     "1-0",
+     0.07
+    ],
+    [
+     "0-1",
+     0.066
+    ],
+    [
+     "2-2",
+     0.064
+    ]
+   ],
+   "result": [
+    0.391,
+    0.25,
+    0.359
+   ],
+   "first": [
+    0.316,
+    0.388,
+    0.296
+   ],
+   "second": [
+    0.34,
+    0.344,
+    0.317
+   ],
+   "more": [
+    0.315,
+    0.238,
+    0.447
+   ],
+   "over15": [
+    0.812
+   ],
+   "over25": [
+    0.587
+   ],
+   "over35": [
+    0.363
+   ],
+   "both": [
+    0.615
+   ],
+   "clean_home": [
+    0.226
+   ],
+   "clean_away": [
+    0.21
+   ]
+  },
+  {
+   "home": "Coventry City",
+   "away": "Brentford",
+   "expected_goals": [
+    1.16,
+    1.97
+   ],
+   "likely_scores": [
+    [
+     "1-1",
+     0.104
+    ],
+    [
+     "1-2",
+     0.098
+    ],
+    [
+     "0-2",
+     0.085
+    ],
+    [
+     "0-1",
+     0.082
+    ],
+    [
+     "1-3",
+     0.064
+    ],
+    [
+     "2-1",
+     0.058
+    ]
+   ],
+   "result": [
+    0.218,
+    0.226,
+    0.557
+   ],
+   "first": [
+    0.206,
+    0.371,
+    0.422
+   ],
+   "second": [
+    0.215,
+    0.326,
+    0.459
+   ],
+   "more": [
+    0.316,
+    0.234,
+    0.45
+   ],
+   "over15": [
+    0.823
+   ],
+   "over25": [
+    0.605
+   ],
+   "over35": [
+    0.382
+   ],
+   "both": [
+    0.595
+   ],
+   "clean_home": [
+    0.14
+   ],
+   "clean_away": [
+    0.313
+   ]
+  },
+  {
+   "home": "Crystal Palace",
+   "away": "Bournemouth",
+   "expected_goals": [
+    1.36,
+    1.49
+   ],
+   "likely_scores": [
+    [
+     "1-1",
+     0.122
+    ],
+    [
+     "1-2",
+     0.087
+    ],
+    [
+     "0-1",
+     0.081
+    ],
+    [
+     "2-1",
+     0.08
+    ],
+    [
+     "1-0",
+     0.074
+    ],
+    [
+     "0-2",
+     0.064
+    ]
+   ],
+   "result": [
+    0.341,
+    0.259,
+    0.401
+   ],
+   "first": [
+    0.28,
+    0.403,
+    0.317
+   ],
+   "second": [
+    0.3,
+    0.357,
+    0.343
+   ],
+   "more": [
+    0.313,
+    0.247,
+    0.44
+   ],
+   "over15": [
+    0.783
+   ],
+   "over25": [
+    0.544
+   ],
+   "over35": [
+    0.32
+   ],
+   "both": [
+    0.581
+   ],
+   "clean_home": [
+    0.224
+   ],
+   "clean_away": [
+    0.257
+   ]
+  },
+  {
+   "home": "Fulham",
+   "away": "Arsenal",
+   "expected_goals": [
+    0.76,
+    1.67
+   ],
+   "likely_scores": [
+    [
+     "0-1",
+     0.142
+    ],
+    [
+     "0-2",
+     0.122
+    ],
+    [
+     "1-1",
+     0.116
+    ],
+    [
+     "1-2",
+     0.093
+    ],
+    [
+     "0-0",
+     0.092
+    ],
+    [
+     "0-3",
+     0.068
+    ]
+   ],
+   "result": [
+    0.164,
+    0.25,
+    0.586
+   ],
+   "first": [
+    0.155,
+    0.427,
+    0.419
+   ],
+   "second": [
+    0.163,
+    0.374,
+    0.463
+   ],
+   "more": [
+    0.306,
+    0.272,
+    0.422
+   ],
+   "over15": [
+    0.703
+   ],
+   "over25": [
+    0.438
+   ],
+   "over35": [
+    0.228
+   ],
+   "both": [
+    0.437
+   ],
+   "clean_home": [
+    0.189
+   ],
+   "clean_away": [
+    0.466
+   ]
+  },
+  {
+   "home": "Ipswich Town",
+   "away": "Chelsea",
+   "expected_goals": [
+    1.3,
+    2.1
+   ],
+   "likely_scores": [
+    [
+     "1-2",
+     0.096
+    ],
+    [
+     "1-1",
+     0.095
+    ],
+    [
+     "0-2",
+     0.074
+    ],
+    [
+     "1-3",
+     0.067
+    ],
+    [
+     "0-1",
+     0.067
+    ],
+    [
+     "2-2",
+     0.062
+    ]
+   ],
+   "result": [
+    0.229,
+    0.217,
+    0.554
+   ],
+   "first": [
+    0.219,
+    0.354,
+    0.427
+   ],
+   "second": [
+    0.227,
+    0.311,
+    0.462
+   ],
+   "more": [
+    0.318,
+    0.223,
+    0.458
+   ],
+   "over15": [
+    0.856
+   ],
+   "over25": [
+    0.659
+   ],
+   "over35": [
+    0.44
+   ],
+   "both": [
+    0.641
+   ],
+   "clean_home": [
+    0.123
+   ],
+   "clean_away": [
+    0.273
+   ],
+   "clubs": {
+    "Ipswich Town": {
+     "all": {
+      "played": 17,
+      "won": 3,
+      "drawn": 4,
+      "lost": 10,
+      "scored": 1.06,
+      "conceded": 2.06
+     },
+     "home": {
+      "played": 8,
+      "won": 2,
+      "drawn": 3,
+      "lost": 3,
+      "scored": 1.0,
+      "conceded": 1.5
+     },
+     "away": {
+      "played": 9,
+      "won": 1,
+      "drawn": 1,
+      "lost": 7,
+      "scored": 1.11,
+      "conceded": 2.56
+     },
+     "last_five": "LLLLD",
+     "scored_first_half": 0.47,
+     "scored_second_half": 0.59,
+     "conceded_first_half": 1.12,
+     "conceded_second_half": 0.94,
+     "clean_sheets": 1,
+     "failed_to_score": 7,
+     "both_scored": 10,
+     "over_2_5": 11
+    },
+    "Chelsea": {
+     "all": {
+      "played": 17,
+      "won": 8,
+      "drawn": 2,
+      "lost": 7,
+      "scored": 1.94,
+      "conceded": 1.76
+     },
+     "home": {
+      "played": 9,
+      "won": 5,
+      "drawn": 1,
+      "lost": 3,
+      "scored": 2.11,
+      "conceded": 1.67
+     },
+     "away": {
+      "played": 8,
+      "won": 3,
+      "drawn": 1,
+      "lost": 4,
+      "scored": 1.75,
+      "conceded": 1.88
+     },
+     "last_five": "WWDLW",
+     "scored_first_half": 0.76,
+     "scored_second_half": 1.18,
+     "conceded_first_half": 0.59,
+     "conceded_second_half": 1.18,
+     "clean_sheets": 3,
+     "failed_to_score": 4,
+     "both_scored": 10,
+     "over_2_5": 12
+    }
+   },
+   "scorers": {
+    "Ipswich Town": [
+     {
+      "player": "Zian Flemming",
+      "position": "FW",
+      "starts": 3,
+      "subs": 12,
+      "goals": 2,
+      "if_he_starts": 0.297
+     },
+     {
+      "player": "Jack Clarke",
+      "position": "FW",
+      "starts": 4,
+      "subs": 12,
+      "goals": 2,
+      "if_he_starts": 0.28
+     },
+     {
+      "player": "Emersonn",
+      "position": "FW",
+      "starts": 14,
+      "subs": 1,
+      "goals": 3,
+      "if_he_starts": 0.246
+     },
+     {
+      "player": "Daizen Maeda",
+      "position": "FW",
+      "starts": 8,
+      "subs": 6,
+      "goals": 1,
+      "if_he_starts": 0.189
+     },
+     {
+      "player": "Julio Enciso",
+      "position": "FW",
+      "starts": 16,
+      "subs": 1,
+      "goals": 2,
+      "if_he_starts": 0.184
+     },
+     {
+      "player": "Florentino Luís",
+      "position": "MF",
+      "starts": 10,
+      "subs": 5,
+      "goals": 2,
+      "if_he_starts": 0.165
+     },
+     {
+      "player": "Jaden Philogene",
+      "position": "FW",
+      "starts": 5,
+      "subs": 4,
+      "goals": 0,
+      "if_he_starts": 0.159
+     },
+     {
+      "player": "Leif Davis",
+      "position": "DF",
+      "starts": 17,
+      "subs": 0,
+      "goals": 3,
+      "if_he_starts": 0.155
+     },
+     {
+      "player": "Abdul Fatawu",
+      "position": "FW",
+      "starts": 12,
+      "subs": 4,
+      "goals": 0,
+      "if_he_starts": 0.106
+     },
+     {
+      "player": "Marcelino Núñez",
+      "position": "MF",
+      "starts": 2,
+      "subs": 2,
+      "goals": 0,
+      "if_he_starts": 0.085
+     },
+     {
+      "player": "Azor Matusiwa",
+      "position": "MF",
+      "starts": 2,
+      "subs": 6,
+      "goals": 0,
+      "if_he_starts": 0.075
+     },
+     {
+      "player": "Abdoul Ouattara",
+      "position": "DF",
+      "starts": 13,
+      "subs": 4,
+      "goals": 1,
+      "if_he_starts": 0.071
+     },
+     {
+      "player": "Dara O'Shea",
+      "position": "DF",
+      "starts": 17,
+      "subs": 0,
+      "goals": 1,
+      "if_he_starts": 0.062
+     },
+     {
+      "player": "Exequiel Palacios",
+      "position": "MF",
+      "starts": 10,
+      "subs": 2,
+      "goals": 0,
+      "if_he_starts": 0.046
+     },
+     {
+      "player": "Saša Lukić",
+      "position": "MF",
+      "starts": 12,
+      "subs": 0,
+      "goals": 0,
+      "if_he_starts": 0.043
+     },
+     {
+      "player": "Darnell Furlong",
+      "position": "DF",
+      "starts": 1,
+      "subs": 1,
+      "goals": 0,
+      "if_he_starts": 0.037
+     },
+     {
+      "player": "Jacob Greaves",
+      "position": "DF",
+      "starts": 8,
+      "subs": 2,
+      "goals": 0,
+      "if_he_starts": 0.019
+     },
+     {
+      "player": "Issa Diop",
+      "position": "DF",
+      "starts": 17,
+      "subs": 0,
+      "goals": 0,
+      "if_he_starts": 0.012
+     },
+     {
+      "player": "Christian Walton",
+      "position": "GK",
+      "starts": 13,
+      "subs": 0,
+      "goals": 0,
+      "if_he_starts": 0.0
+     },
+     {
+      "player": "Kjell Scherpen",
+      "position": "GK",
+      "starts": 4,
+      "subs": 0,
+      "goals": 0,
+      "if_he_starts": 0.0
+     }
+    ],
+    "Chelsea": [
+     {
+      "player": "João Pedro",
+      "position": "FW",
+      "starts": 7,
+      "subs": 1,
+      "goals": 8,
+      "if_he_starts": 0.535
+     },
+     {
+      "player": "Emmanuel Emegha",
+      "position": "FW",
+      "starts": 3,
+      "subs": 3,
+      "goals": 4,
+      "if_he_starts": 0.452
+     },
+     {
+      "player": "Estêvão",
+      "position": "FW",
+      "starts": 3,
+      "subs": 10,
+      "goals": 2,
+      "if_he_starts": 0.279
+     },
+     {
+      "player": "Morgan Rogers",
+      "position": "MF",
+      "starts": 17,
+      "subs": 0,
+      "goals": 6,
+      "if_he_starts": 0.264
+     },
+     {
+      "player": "Pedro Neto",
+      "position": "FW",
+      "starts": 15,
+      "subs": 2,
+      "goals": 3,
+      "if_he_starts": 0.209
+     },
+     {
+      "player": "Cole Palmer",
+      "position": "MF",
+      "starts": 16,
+      "subs": 1,
+      "goals": 4,
+      "if_he_starts": 0.198
+     },
+     {
+      "player": "Geovany Quenda",
+      "position": "FW",
+      "starts": 1,
+      "subs": 8,
+      "goals": 0,
+      "if_he_starts": 0.177
+     },
+     {
+      "player": "Jordan Henderson",
+      "position": "MF",
+      "starts": 8,
+      "subs": 2,
+      "goals": 2,
+      "if_he_starts": 0.173
+     },
+     {
+      "player": "Danny Welbeck",
+      "position": "FW",
+      "starts": 4,
+      "subs": 11,
+      "goals": 0,
+      "if_he_starts": 0.131
+     },
+     {
+      "player": "Levi Colwill",
+      "position": "DF",
+      "starts": 14,
+      "subs": 1,
+      "goals": 2,
+      "if_he_starts": 0.11
+     },
+     {
+      "player": "Moisés Caicedo",
+      "position": "MF",
+      "starts": 12,
+      "subs": 1,
+      "goals": 1,
+      "if_he_starts": 0.091
+     },
+     {
+      "player": "Roméo Lavia",
+      "position": "MF",
+      "starts": 12,
+      "subs": 3,
+      "goals": 1,
+      "if_he_starts": 0.088
+     },
+     {
+      "player": "Valentín Barco",
+      "position": "MF",
+      "starts": 1,
+      "subs": 7,
+      "goals": 0,
+      "if_he_starts": 0.071
+     },
+     {
+      "player": "Reece James",
+      "position": "DF",
+      "starts": 3,
+      "subs": 1,
+      "goals": 0,
+      "if_he_starts": 0.026
+     },
+     {
+      "player": "Marco Palestra",
+      "position": "DF",
+      "starts": 4,
+      "subs": 4,
+      "goals": 0,
+      "if_he_starts": 0.022
+     },
+     {
+      "player": "Jorrel Hato",
+      "position": "DF",
+      "starts": 6,
+      "subs": 0,
+      "goals": 0,
+      "if_he_starts": 0.021
+     },
+     {
+      "player": "Malo Gusto",
+      "position": "DF",
+      "starts": 6,
+      "subs": 7,
+      "goals": 0,
+      "if_he_starts": 0.018
+     },
+     {
+      "player": "Wesley Fofana",
+      "position": "DF",
+      "starts": 8,
+      "subs": 1,
+      "goals": 0,
+      "if_he_starts": 0.017
+     },
+     {
+      "player": "Maxence Lacroix",
+      "position": "DF",
+      "starts": 8,
+      "subs": 1,
+      "goals": 0,
+      "if_he_starts": 0.017
+     },
+     {
+      "player": "Pep Chavarría",
+      "position": "DF",
+      "starts": 10,
+      "subs": 5,
+      "goals": 0,
+      "if_he_starts": 0.014
+     },
+     {
+      "player": "Josh Acheampong",
+      "position": "DF",
+      "starts": 12,
+      "subs": 3,
+      "goals": 0,
+      "if_he_starts": 0.013
+     },
+     {
+      "player": "Emiliano Martínez",
+      "position": "GK",
+      "starts": 13,
+      "subs": 0,
+      "goals": 0,
+      "if_he_starts": 0.0
+     },
+     {
+      "player": "Mike Penders",
+      "position": "GK",
+      "starts": 3,
+      "subs": 1,
+      "goals": 0,
+      "if_he_starts": 0.0
+     },
+     {
+      "player": "Robert Sánchez",
+      "position": "GK",
+      "starts": 1,
+      "subs": 0,
+      "goals": 0,
+      "if_he_starts": 0.0
+     }
+    ]
+   }
+  },
+  {
+   "home": "Manchester United",
+   "away": "Sunderland",
+   "expected_goals": [
+    1.68,
+    0.97
+   ],
+   "likely_scores": [
+    [
+     "1-1",
+     0.12
+    ],
+    [
+     "1-0",
+     0.114
+    ],
+    [
+     "2-0",
+     0.1
+    ],
+    [
+     "2-1",
+     0.097
+    ],
+    [
+     "0-0",
+     0.075
+    ],
+    [
+     "0-1",
+     0.064
+    ]
+   ],
+   "result": [
+    0.535,
+    0.252,
+    0.213
+   ],
+   "first": [
+    0.395,
+    0.412,
+    0.193
+   ],
+   "second": [
+    0.433,
+    0.363,
+    0.204
+   ],
+   "more": [
+    0.31,
+    0.259,
+    0.432
+   ],
+   "over15": [
+    0.746
+   ],
+   "over25": [
+    0.493
+   ],
+   "over35": [
+    0.274
+   ],
+   "both": [
+    0.509
+   ],
+   "clean_home": [
+    0.379
+   ],
+   "clean_away": [
+    0.187
+   ]
+  },
+  {
+   "home": "Newcastle United",
+   "away": "Nottingham Forest",
+   "expected_goals": [
+    1.66,
+    1.11
+   ],
+   "likely_scores": [
+    [
+     "1-1",
+     0.12
+    ],
+    [
+     "1-0",
+     0.1
+    ],
+    [
+     "2-1",
+     0.096
+    ],
+    [
+     "2-0",
+     0.086
+    ],
+    [
+     "0-0",
+     0.068
+    ],
+    [
+     "0-1",
+     0.065
+    ]
+   ],
+   "result": [
+    0.497,
+    0.253,
+    0.25
+   ],
+   "first": [
+    0.375,
+    0.405,
+    0.22
+   ],
+   "second": [
+    0.409,
+    0.358,
+    0.233
+   ],
+   "more": [
+    0.312,
+    0.252,
+    0.437
+   ],
+   "over15": [
+    0.768
+   ],
+   "over25": [
+    0.522
+   ],
+   "over35": [
+    0.301
+   ],
+   "both": [
+    0.547
+   ],
+   "clean_home": [
+    0.33
+   ],
+   "clean_away": [
+    0.19
+   ]
+  }
+ ]
+}

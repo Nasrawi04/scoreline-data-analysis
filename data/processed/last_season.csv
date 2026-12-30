@@ -1,0 +1,616 @@
+player,key,position,club,goals,full
+David Raya,davidraya,GK,Arsenal,0,33.3
+William Saliba,williamsaliba,DF,Arsenal,1,27.27
+Cristhian Mosquera,cristhianmosquera,DF,Arsenal,0,11.07
+Ben White,benwhite,DF,Arsenal,0,8.91
+Piero Hincapié,pierohincapie,DF,Arsenal,1,19.35
+Gabriel Magalhães,gabrielmagalhaes,DF,Arsenal,3,27.54
+Bukayo Saka,bukayosaka,FW,Arsenal,7,24.12
+Martin Ødegaard,martinodegaard,MF,Arsenal,1,16.56
+Gabriel Jesus,gabrieljesus,FW,Arsenal,3,5.67
+Eberechi Eze,eberechieze,FW,Arsenal,7,21.87
+Gabriel Martinelli,gabrielmartinelli,FW,Arsenal,1,15.03
+Jurriën Timber,jurrientimber,DF,Arsenal,3,25.74
+Kepa Arrizabalaga,kepaarrizabalaga,GK,Arsenal,0,0.9
+Viktor Gyökeres,viktorgyokeres,FW,Arsenal,14,26.1
+Christian Nørgaard,christiannorgaard,MF,Arsenal,0,2.52
+Leandro Trossard,leandrotrossard,FW,Arsenal,6,21.6
+Noni Madueke,nonimadueke,FW,Arsenal,3,17.1
+Ethan Nwaneri,ethannwaneri,MF,Arsenal,0,1.62
+Mikel Merino,mikelmerino,MF,Arsenal,4,12.24
+Kai Havertz,kaihavertz,FW,Arsenal,2,7.65
+Riccardo Calafiori,riccardocalafiori,DF,Arsenal,1,21.51
+Tommy Setford,tommysetford,GK,Arsenal,0,0.0
+Martín Zubimendi,martinzubimendi,MF,Arsenal,5,31.68
+Declan Rice,declanrice,MF,Arsenal,4,31.77
+Myles Lewis-Skelly,myleslewisskelly,MF,Arsenal,0,8.55
+Jaden Dixon,jadendixon,DF,Arsenal,0,0.0
+Max Dowman,maxdowman,MF,Arsenal,1,2.25
+Andre Harriman-Annous,andreharrimanannous,FW,Arsenal,0,0.0
+Ife Ibrahim,ifeibrahim,MF,Arsenal,0,0.0
+Brando Bailey-Joseph,brandobaileyjoseph,FW,Arsenal,0,0.0
+Marli Salmon,marlisalmon,DF,Arsenal,0,0.0
+Matty Cash,mattycash,DF,Aston Villa,3,30.87
+Victor Lindelöf,victorlindelof,DF,Aston Villa,0,11.52
+Ezri Konsa,ezrikonsa,DF,Aston Villa,0,30.6
+Tyrone Mings,tyronemings,DF,Aston Villa,0,14.04
+Ross Barkley,rossbarkley,MF,Aston Villa,3,10.08
+John McGinn,johnmcginn,MF,Aston Villa,5,25.74
+Youri Tielemans,youritielemans,MF,Aston Villa,0,19.98
+Harvey Elliott,harveyelliott,MF,Aston Villa,0,1.71
+Emiliano Buendía,emilianobuendia,MF,Aston Villa,6,22.95
+Ollie Watkins,olliewatkins,FW,Aston Villa,16,30.78
+Lucas Digne,lucasdigne,DF,Aston Villa,0,21.6
+Pau Torres,pautorres,DF,Aston Villa,0,17.01
+Andrés García,andresgarcia,DF,Aston Villa,0,2.25
+Tammy Abraham,tammyabraham,FW,Aston Villa,2,4.5
+Jadon Sancho,jadonsancho,FW,Aston Villa,0,11.88
+Douglas Luiz,douglasluiz,MF,Aston Villa,1,7.92
+Ian Maatsen,ianmaatsen,DF,Aston Villa,0,18.81
+Emiliano Martínez,emilianomartinez,GK,Aston Villa,0,28.8
+Amadou Onana,amadouonana,MF,Aston Villa,2,19.98
+Lamare Bogarde,lamarebogarde,MF,Aston Villa,0,14.49
+Morgan Rogers,morganrogers,MF,Aston Villa,10,33.3
+Leon Bailey,leonbailey,FW,Aston Villa,0,5.4
+Marco Bizot,marcobizot,GK,Aston Villa,0,5.67
+Boubacar Kamara,boubacarkamara,MF,Aston Villa,1,15.57
+Alysson,alysson,FW,Aston Villa,0,0.81
+George Hemmings,georgehemmings,MF,Aston Villa,0,0.54
+Bradley Burrowes,bradleyburrowes,MF,Aston Villa,0,0.27
+Donyell Malen,donyellmalen,FW,Aston Villa,4,8.82
+Jamaldeen Jimoh-Aloba,jamaldeenjimohaloba,MF,Aston Villa,0,0.27
+Evann Guessand,evannguessand,FW,Aston Villa,0,7.29
+Kadan Young,kadanyoung,FW,Aston Villa,0,0.0
+Đorđe Petrović,dordepetrovic,GK,Bournemouth,0,34.2
+Adrien Truffert,adrientruffert,DF,Bournemouth,1,34.2
+Lewis Cook,lewiscook,MF,Bournemouth,0,9.9
+Marcos Senesi,marcossenesi,DF,Bournemouth,0,33.3
+Julio Soler,juliosoler,DF,Bournemouth,0,0.81
+David Brooks,davidbrooks,MF,Bournemouth,1,16.56
+Alex Scott,alexscott,MF,Bournemouth,3,31.41
+Evanilson,evanilson,FW,Bournemouth,0,29.88
+Ryan Christie,ryanchristie,MF,Bournemouth,2,12.69
+Ben Gannon-Doak,bengannondoak,FW,Bournemouth,0,2.16
+Tyler Adams,tyleradams,MF,Bournemouth,2,19.98
+Adam Smith,adamsmith,DF,Bournemouth,0,14.76
+Marcus Tavernier,marcustavernier,MF,Bournemouth,7,28.71
+Bafodé Diakité,bafodediakite,DF,Bournemouth,0,14.31
+Justin Kluivert,justinkluivert,FW,Bournemouth,2,11.7
+Álex Jiménez,alexjimenez,DF,Bournemouth,1,24.75
+Amine Adli,amineadli,MF,Bournemouth,3,14.67
+Eli Junior Kroupi,elijuniorkroupi,FW,Bournemouth,13,22.14
+James Hill,jameshill,DF,Bournemouth,0,21.69
+Enes Ünal,enesunal,FW,Bournemouth,1,5.94
+Alex Tóth,alextoth,MF,Bournemouth,0,3.69
+Rayan,rayan,FW,Bournemouth,5,12.24
+Veljko Milosavljević,veljkomilosavljevic,DF,Bournemouth,0,4.41
+Remy Rees-Dottin,remyreesdottin,FW,Bournemouth,0,0.0
+Julián Araujo,julianaraujo,DF,Bournemouth,0,0.0
+Hamed Traorè,hamedtraore,MF,Bournemouth,0,0.27
+Ben Winterburn,benwinterburn,MF,Bournemouth,0,0.27
+Antoine Semenyo,antoinesemenyo,FW,Bournemouth,10,18.0
+Bart Verbruggen,bartverbruggen,GK,Brighton & Hove Albion,0,34.2
+Igor,igor,DF,Brighton & Hove Albion,0,0.0
+Lewis Dunk,lewisdunk,DF,Brighton & Hove Albion,1,28.44
+Jan Paul van Hecke,janpaulvanhecke,DF,Brighton & Hove Albion,3,32.4
+Solly March,sollymarch,MF,Brighton & Hove Albion,0,1.08
+Stefanos Tzimas,stefanostzimas,FW,Brighton & Hove Albion,1,3.06
+Georginio Rutter,georginiorutter,FW,Brighton & Hove Albion,3,21.24
+Yankuba Minteh,yankubaminteh,MF,Brighton & Hove Albion,3,25.56
+Jack Hinshelwood,jackhinshelwood,MF,Brighton & Hove Albion,4,19.89
+Carlos Baleba,carlosbaleba,MF,Brighton & Hove Albion,0,22.86
+Danny Welbeck,dannywelbeck,FW,Brighton & Hove Albion,13,26.37
+Charalampos Kostoulas,charalamposkostoulas,FW,Brighton & Hove Albion,2,6.93
+James Milner,jamesmilner,MF,Brighton & Hove Albion,1,9.81
+Olivier Boscagli,olivierboscagli,DF,Brighton & Hove Albion,0,8.91
+Kaoru Mitoma,kaorumitoma,MF,Brighton & Hove Albion,3,17.82
+Jason Steele,jasonsteele,GK,Brighton & Hove Albion,0,0.0
+Ferdi Kadıoğlu,ferdikadioglu,DF,Brighton & Hove Albion,1,31.41
+Diego Gómez,diegogomez,MF,Brighton & Hove Albion,5,25.02
+Yasin Ayari,yasinayari,MF,Brighton & Hove Albion,3,20.43
+Mats Wieffer,matswieffer,MF,Brighton & Hove Albion,2,21.51
+Maxim De Cuyper,maximdecuyper,DF,Brighton & Hove Albion,2,18.81
+Pascal Groß,pascalgross,MF,Brighton & Hove Albion,1,16.47
+Matt O'Riley,mattoriley,MF,Brighton & Hove Albion,1,2.88
+Joël Veltman,joelveltman,DF,Brighton & Hove Albion,1,12.15
+Charlie Tasker,charlietasker,DF,Brighton & Hove Albion,0,0.0
+Harry Howell,harryhowell,MF,Brighton & Hove Albion,0,1.44
+Nehemiah Oriola,nehemiahoriola,MF,Brighton & Hove Albion,0,0.27
+Brajan Gruda,brajangruda,MF,Brighton & Hove Albion,1,10.17
+Tom Watson,tomwatson,MF,Brighton & Hove Albion,0,1.62
+Diego Coppola,diegocoppola,DF,Brighton & Hove Albion,0,2.61
+Joe Knight,joeknight,MF,Brighton & Hove Albion,0,0.27
+Caoimhín Kelleher,caoimhinkelleher,GK,Brentford,0,33.3
+Aaron Hickey,aaronhickey,DF,Brentford,0,10.71
+Rico Henry,ricohenry,DF,Brentford,0,15.57
+Sepp van den Berg,seppvandenberg,DF,Brentford,0,27.54
+Ethan Pinnock,ethanpinnock,DF,Brentford,0,3.6
+Jordan Henderson,jordanhenderson,MF,Brentford,1,22.5
+Kevin Schade,kevinschade,FW,Brentford,8,29.61
+Mathias Jensen,mathiasjensen,MF,Brentford,3,26.1
+Igor Thiago,igorthiago,FW,Brentford,22,33.57
+Josh Dasilva,joshdasilva,MF,Brentford,0,0.54
+Reiss Nelson,reissnelson,FW,Brentford,0,2.7
+Hákon Valdimarsson,hakonvaldimarsson,GK,Brentford,0,0.9
+Fábio Carvalho,fabiocarvalho,MF,Brentford,1,2.25
+Frank Onyeka,frankonyeka,MF,Brentford,0,1.62
+Antoni Milambo,antonimilambo,MF,Brentford,0,0.9
+Yehor Yarmolyuk,yehoryarmolyuk,MF,Brentford,0,28.89
+Dango Ouattara,dangoouattara,FW,Brentford,7,24.39
+Kristoffer Ajer,kristofferajer,DF,Brentford,0,19.89
+Nathan Collins,nathancollins,DF,Brentford,1,29.61
+Keane Lewis-Potter,keanelewispotter,DF,Brentford,3,23.58
+Mikkel Damsgaard,mikkeldamsgaard,MF,Brentford,4,23.4
+Myles Peart-Harris,mylespeartharris,MF,Brentford,0,0.27
+Yunus Konak,yunuskonak,MF,Brentford,0,0.0
+Vitaly Janelt,vitalyjanelt,MF,Brentford,1,16.2
+Michael Kayode,michaelkayode,DF,Brentford,1,32.4
+Gustavo Nunes,gustavonunes,FW,Brentford,0,0.0
+Benjamin Arthur,benjaminarthur,DF,Brentford,0,0.0
+Romelle Donovan,romelledonovan,FW,Brentford,0,1.08
+Kaye Furo,kayefuro,FW,Brentford,0,0.27
+Luka Bentt,lukabentt,MF,Brentford,0,0.0
+Martin Dúbravka,martindubravka,GK,Burnley,0,31.5
+Kyle Walker,kylewalker,DF,Burnley,0,31.77
+Quilindschy Hartman,quilindschyhartman,DF,Burnley,0,18.9
+Joe Worrall,joeworrall,DF,Burnley,0,6.12
+Maxime Estève,maximeesteve,DF,Burnley,0,30.6
+Axel Tuanzebe,axeltuanzebe,DF,Burnley,1,12.6
+Jacob Bruun Larsen,jacobbruunlarsen,FW,Burnley,0,13.86
+Lesley Ugochukwu,lesleyugochukwu,MF,Burnley,3,26.46
+Lyle Foster,lylefoster,FW,Burnley,3,16.47
+Marcus Edwards,marcusedwards,FW,Burnley,1,13.14
+Jaidon Anthony,jaidonanthony,FW,Burnley,8,30.15
+Bashir Humphreys,bashirhumphreys,DF,Burnley,0,16.11
+Max Weiß,maxweiss,GK,Burnley,0,2.7
+Florentino Luís,florentinoluis,MF,Burnley,0,24.12
+Loum Tchaouna,loumtchaouna,FW,Burnley,2,16.65
+Hjalmar Ekdal,hjalmarekdal,DF,Burnley,0,15.84
+Zian Flemming,zianflemming,FW,Burnley,11,21.06
+James Ward-Prowse,jameswardprowse,MF,Burnley,0,7.92
+Aaron Ramsey,aaronramsey,MF,Burnley,0,0.0
+Oliver Sonne,oliversonne,DF,Burnley,1,2.52
+Lucas Pires,lucaspires,DF,Burnley,0,14.85
+Josh Cullen,joshcullen,MF,Burnley,0,16.2
+Zeki Amdouni,zekiamdouni,FW,Burnley,0,1.08
+Armando Broja,armandobroja,FW,Burnley,1,11.52
+Hannibal Mejbri,hannibalmejbri,MF,Burnley,1,16.74
+Josh Laurent,joshlaurent,MF,Burnley,1,20.25
+Mike Trésor,miketresor,MF,Burnley,0,1.62
+Jaydon Banel,jaydonbanel,FW,Burnley,0,0.27
+Ashley Barnes,ashleybarnes,FW,Burnley,0,1.89
+Ellis Clark,ellisclark,MF,Burnley,0,0.0
+Robert Sánchez,robertsanchez,GK,Chelsea,0,31.5
+Marc Cucurella,marccucurella,DF,Chelsea,1,28.71
+Tosin Adarabioyo,tosinadarabioyo,DF,Chelsea,0,8.46
+Benoît Badiashile,benoitbadiashile,DF,Chelsea,0,6.84
+Levi Colwill,levicolwill,DF,Chelsea,0,2.07
+Pedro Neto,pedroneto,FW,Chelsea,5,28.08
+Enzo Fernández,enzofernandez,MF,Chelsea,10,31.77
+Liam Delap,liamdelap,FW,Chelsea,1,15.12
+Cole Palmer,colepalmer,MF,Chelsea,10,22.14
+Jamie Gittens,jamiegittens,FW,Chelsea,0,7.47
+Filip Jörgensen,filipjorgensen,GK,Chelsea,0,3.24
+Dário Essugo,darioessugo,MF,Chelsea,0,0.81
+Andrey Santos,andreysantos,MF,Chelsea,1,15.48
+Mamadou Sarr,mamadousarr,DF,Chelsea,0,1.44
+João Pedro,joaopedro,FW,Chelsea,15,28.98
+Jorrel Hato,jorrelhato,DF,Chelsea,0,13.5
+Trevoh Chalobah,trevohchalobah,DF,Chelsea,3,28.71
+Reece James,reecejames,DF,Chelsea,2,20.43
+Moisés Caicedo,moisescaicedo,MF,Chelsea,3,29.07
+Malo Gusto,malogusto,DF,Chelsea,2,25.56
+Teddy Sharman-Lowe,teddysharmanlowe,GK,Chelsea,0,0.0
+Wesley Fofana,wesleyfofana,DF,Chelsea,0,19.35
+Josh Acheampong,joshacheampong,DF,Chelsea,1,9.63
+Marc Guiu,marcguiu,FW,Chelsea,0,2.79
+Estêvão,estevao,FW,Chelsea,2,13.5
+Gabriel Slonina,gabrielslonina,GK,Chelsea,0,0.0
+Roméo Lavia,romeolavia,MF,Chelsea,0,5.76
+Reggie Walsh,reggiewalsh,MF,Chelsea,0,0.0
+Alejandro Garnacho,alejandrogarnacho,FW,Chelsea,1,15.3
+Jesse Derry,jessederry,FW,Chelsea,0,0.9
+Shim Mheuka,shimmheuka,FW,Chelsea,0,0.27
+Ryan Kavuma-McQueen,ryankavumamcqueen,MF,Chelsea,0,0.0
+Mykhailo Mudryk,mykhailomudryk,FW,Chelsea,0,0.0
+Facundo Buonanotte,facundobuonanotte,MF,Chelsea,0,0.9
+Tyrique George,tyriquegeorge,FW,Chelsea,0,1.08
+Dean Henderson,deanhenderson,GK,Crystal Palace,0,33.3
+Daniel Muñoz,danielmunoz,DF,Crystal Palace,4,26.1
+Tyrick Mitchell,tyrickmitchell,DF,Crystal Palace,1,32.94
+Maxence Lacroix,maxencelacroix,DF,Crystal Palace,1,31.5
+Ismaïla Sarr,ismailasarr,FW,Crystal Palace,9,22.68
+Jefferson Lerma,jeffersonlerma,MF,Crystal Palace,0,19.71
+Eddie Nketiah,eddienketiah,FW,Crystal Palace,2,4.5
+Yéremy Pino,yeremypino,MF,Crystal Palace,2,25.56
+Brennan Johnson,brennanjohnson,FW,Crystal Palace,0,13.05
+Christantus Uche,christantusuche,FW,Crystal Palace,0,3.78
+Jean-Philippe Mateta,jeanphilippemateta,FW,Crystal Palace,12,24.39
+Nathaniel Clyne,nathanielclyne,DF,Crystal Palace,0,7.11
+Daichi Kamada,daichikamada,MF,Crystal Palace,0,21.42
+Will Hughes,willhughes,MF,Crystal Palace,0,20.34
+Adam Wharton,adamwharton,MF,Crystal Palace,1,27.45
+Jørgen Strand Larsen,jorgenstrandlarsen,FW,Crystal Palace,3,11.34
+Jaydee Canvot,jaydeecanvot,DF,Crystal Palace,0,14.22
+Borna Sosa,bornasosa,DF,Crystal Palace,0,1.89
+Chris Richards,chrisrichards,DF,Crystal Palace,1,28.44
+Evann Guessand,evannguessand,FW,Crystal Palace,1,4.05
+Chadi Riad,chadiriad,DF,Crystal Palace,0,6.21
+Kaden Rodney,kadenrodney,MF,Crystal Palace,0,0.27
+Walter Benítez,walterbenitez,GK,Crystal Palace,0,0.9
+Justin Devenny,justindevenny,MF,Crystal Palace,1,10.08
+Rio Cardines,riocardines,DF,Crystal Palace,0,0.9
+George King,georgeking,DF,Crystal Palace,0,0.0
+Dean Benamar,deanbenamar,DF,Crystal Palace,0,0.0
+Benjamin Casey,benjamincasey,FW,Crystal Palace,0,0.0
+Joél Drakes-Thomas,joeldrakesthomas,DF,Crystal Palace,0,0.54
+Romain Esse,romainesse,FW,Crystal Palace,0,1.08
+Marc Guéhi,marcguehi,DF,Crystal Palace,2,18.0
+Eberechi Eze,eberechieze,FW,Crystal Palace,0,0.9
+Odsonne Édouard,odsonneedouard,FW,Crystal Palace,0,0.27
+Jordan Pickford,jordanpickford,GK,Everton,0,34.2
+Nathan Patterson,nathanpatterson,DF,Everton,0,3.78
+Michael Keane,michaelkeane,DF,Everton,3,27.18
+James Tarkowski,jamestarkowski,DF,Everton,2,33.3
+Dwight McNeil,dwightmcneil,FW,Everton,0,14.76
+Beto,beto,FW,Everton,9,20.7
+Iliman Ndiaye,ilimanndiaye,FW,Everton,6,28.8
+Thierno Barry,thiernobarry,FW,Everton,8,23.49
+Mark Travers,marktravers,GK,Everton,0,0.0
+Jake O'Brien,jakeobrien,DF,Everton,1,32.04
+Vitaliy Mykolenko,vitaliymykolenko,DF,Everton,0,29.7
+Jack Grealish,jackgrealish,FW,Everton,2,16.74
+Tyrique George,tyriquegeorge,FW,Everton,0,3.6
+Tyler Dibling,tylerdibling,FW,Everton,0,6.3
+Kiernan Dewsbury-Hall,kiernandewsburyhall,MF,Everton,8,27.27
+Séamus Coleman,seamuscoleman,DF,Everton,0,1.98
+Charly Alcaraz,charlyalcaraz,MF,Everton,0,9.18
+Idrissa Gueye,idrissagueye,MF,Everton,0,22.5
+Jarrad Branthwaite,jarradbranthwaite,DF,Everton,1,7.11
+Merlin Röhl,merlinrohl,MF,Everton,1,8.1
+James Garner,jamesgarner,MF,Everton,2,34.2
+Adam Aznou,adamaznou,DF,Everton,0,0.0
+Tim Iroegbunam,timiroegbunam,MF,Everton,0,18.54
+Harrison Armstrong,harrisonarmstrong,MF,Everton,0,7.29
+Reece Welch,reecewelch,DF,Everton,0,0.0
+Elijah Campbell,elijahcampbell,DF,Everton,0,0.0
+Bernd Leno,berndleno,GK,Fulham,0,34.2
+Kenny Tete,kennytete,DF,Fulham,1,19.17
+Calvin Bassey,calvinbassey,DF,Fulham,1,25.74
+Joachim Andersen,joachimandersen,DF,Fulham,0,29.7
+Harrison Reed,harrisonreed,MF,Fulham,1,2.52
+Raúl Jiménez,rauljimenez,FW,Fulham,9,26.73
+Harry Wilson,harrywilson,FW,Fulham,10,29.88
+Rodrigo Muniz,rodrigomuniz,FW,Fulham,1,11.97
+Tom Cairney,tomcairney,MF,Fulham,0,10.26
+Oscar Bobb,oscarbobb,FW,Fulham,0,7.56
+Jorge Cuenca,jorgecuenca,DF,Fulham,0,10.98
+Sander Berge,sanderberge,MF,Fulham,0,30.87
+Alex Iwobi,alexiwobi,FW,Fulham,4,26.1
+Jonah Kusi-Asare,jonahkusiasare,FW,Fulham,0,1.89
+Samuel Chukwueze,samuelchukwueze,FW,Fulham,3,12.51
+Saša Lukić,sasalukic,MF,Fulham,1,19.62
+Timothy Castagne,timothycastagne,DF,Fulham,0,20.7
+Kevin,kevin,FW,Fulham,1,12.69
+Benjamin Lecomte,benjaminlecomte,GK,Fulham,0,0.0
+Josh King,joshking,MF,Fulham,1,18.09
+Ryan Sessegnon,ryansessegnon,DF,Fulham,0,19.89
+Issa Diop,issadiop,DF,Fulham,1,8.55
+Emile Smith Rowe,emilesmithrowe,MF,Fulham,3,23.85
+Antonee Robinson,antoneerobinson,DF,Fulham,1,16.65
+Adama Traoré,adamatraore,FW,Fulham,0,4.68
+Lucas Perri,lucasperri,GK,Leeds United,0,14.4
+Jayden Bogle,jaydenbogle,DF,Leeds United,1,29.34
+Gabriel Gudmundsson,gabrielgudmundsson,DF,Leeds United,0,28.17
+Ethan Ampadu,ethanampadu,MF,Leeds United,1,31.5
+Pascal Struijk,pascalstruijk,DF,Leeds United,0,30.24
+Joe Rodon,joerodon,DF,Leeds United,2,30.24
+Daniel James,danieljames,MF,Leeds United,0,8.91
+Sean Longstaff,seanlongstaff,MF,Leeds United,2,12.51
+Dominic Calvert-Lewin,dominiccalvertlewin,FW,Leeds United,14,28.35
+Joël Piroe,joelpiroe,FW,Leeds United,0,5.58
+Brenden Aaronson,brendenaaronson,MF,Leeds United,4,28.89
+Lukas Nmecha,lukasnmecha,FW,Leeds United,6,14.4
+Jaka Bijol,jakabijol,DF,Leeds United,1,19.98
+Anton Stach,antonstach,MF,Leeds United,5,25.47
+Noah Okafor,noahokafor,FW,Leeds United,8,19.53
+Jack Harrison,jackharrison,MF,Leeds United,0,3.6
+Ao Tanaka,aotanaka,MF,Leeds United,2,16.38
+Sebastiaan Bornauw,sebastiaanbornauw,DF,Leeds United,0,6.39
+James Justin,jamesjustin,DF,Leeds United,2,21.33
+Sam Byram,sambyram,DF,Leeds United,0,0.54
+Karl Darlow,karldarlow,GK,Leeds United,0,19.8
+Wilfried Gnonto,wilfriedgnonto,FW,Leeds United,0,8.73
+Facundo Buonanotte,facundobuonanotte,MF,Leeds United,0,0.81
+Ilia Gruev,iliagruev,MF,Leeds United,0,15.66
+Alisson Becker,alissonbecker,GK,Liverpool,0,23.4
+Joe Gomez,joegomez,DF,Liverpool,0,10.08
+Wataru Endo,wataruendo,MF,Liverpool,0,2.79
+Virgil van Dijk,virgilvandijk,DF,Liverpool,6,34.2
+Ibrahima Konaté,ibrahimakonate,DF,Liverpool,1,32.4
+Milos Kerkez,miloskerkez,DF,Liverpool,2,26.19
+Florian Wirtz,florianwirtz,MF,Liverpool,5,25.92
+Dominik Szoboszlai,dominikszoboszlai,MF,Liverpool,6,32.4
+Alexander Isak,alexanderisak,FW,Liverpool,3,8.82
+Alexis Mac Allister,alexismacallister,MF,Liverpool,2,30.15
+Mohamed Salah,mohamedsalah,FW,Liverpool,7,21.78
+Conor Bradley,conorbradley,DF,Liverpool,0,11.61
+Federico Chiesa,federicochiesa,FW,Liverpool,2,7.65
+Giovanni Leoni,giovannileoni,DF,Liverpool,0,0.0
+Curtis Jones,curtisjones,MF,Liverpool,1,20.52
+Cody Gakpo,codygakpo,FW,Liverpool,7,29.88
+Hugo Ekitike,hugoekitike,FW,Liverpool,11,20.79
+Giorgi Mamardashvili,giorgimamardashvili,GK,Liverpool,0,9.0
+Andy Robertson,andyrobertson,DF,Liverpool,1,13.41
+Freddie Woodman,freddiewoodman,GK,Liverpool,0,2.07
+Jeremie Frimpong,jeremiefrimpong,DF,Liverpool,0,13.23
+Ryan Gravenberch,ryangravenberch,MF,Liverpool,5,31.14
+Trey Nyoni,treynyoni,MF,Liverpool,0,1.62
+Calvin Ramsay,calvinramsay,DF,Liverpool,0,0.0
+Kaide Gordon,kaidegordon,FW,Liverpool,0,0.0
+Amara Nallo,amaranallo,DF,Liverpool,0,0.0
+Kieran Morrison,kieranmorrison,MF,Liverpool,0,0.0
+Rio Ngumoha,riongumoha,FW,Liverpool,2,8.28
+Jayden Danns,jaydendanns,FW,Liverpool,0,0.0
+Wellity Lucky,wellitylucky,DF,Liverpool,0,0.0
+Harvey Elliott,harveyelliott,MF,Liverpool,0,0.27
+Trent Kone-Doherty,trentkonedoherty,FW,Liverpool,0,0.0
+James Trafford,jamestrafford,GK,Manchester City,0,2.91
+Rúben Dias,rubendias,DF,Manchester City,2,19.63
+Tijjani Reijnders,tijjanireijnders,MF,Manchester City,5,21.08
+John Stones,johnstones,DF,Manchester City,0,6.54
+Nathan Aké,nathanake,DF,Manchester City,0,13.81
+Omar Marmoush,omarmarmoush,FW,Manchester City,3,15.99
+Mateo Kovačić,mateokovacic,MF,Manchester City,0,4.36
+Erling Haaland,erlinghaaland,FW,Manchester City,27,25.44
+Rayan Cherki,rayancherki,MF,Manchester City,4,24.72
+Jérémy Doku,jeremydoku,MF,Manchester City,5,21.81
+Nico González,nicogonzalez,MF,Manchester City,1,18.17
+Marc Guéhi,marcguehi,DF,Manchester City,1,10.9
+Rodri,rodri,MF,Manchester City,1,15.99
+Bernardo Silva,bernardosilva,MF,Manchester City,2,27.62
+Rayan Aït-Nouri,rayanaitnouri,DF,Manchester City,0,13.09
+Joško Gvardiol,joskogvardiol,DF,Manchester City,2,13.09
+Gianluigi Donnarumma,gianluigidonnarumma,GK,Manchester City,0,24.72
+Savinho,savinho,MF,Manchester City,1,18.17
+Matheus Nunes,matheusnunes,MF,Manchester City,1,25.44
+Nico O'Reilly,nicooreilly,MF,Manchester City,5,24.72
+Antoine Semenyo,antoinesemenyo,MF,Manchester City,7,13.09
+Kalvin Phillips,kalvinphillips,MF,Manchester City,0,0.0
+Abdukodir Khusanov,abdukodirkhusanov,DF,Manchester City,0,15.27
+Phil Foden,philfoden,MF,Manchester City,7,23.99
+Oscar Bobb,oscarbobb,MF,Manchester City,0,6.54
+Ryan McAidoo,ryanmcaidoo,MF,Manchester City,0,0.0
+Charlie Gray,charliegray,MF,Manchester City,0,0.0
+Divine Mukasa,divinemukasa,MF,Manchester City,0,1.45
+Max Alleyne,maxalleyne,DF,Manchester City,0,1.45
+Jaden Heskey,jadenheskey,FW,Manchester City,0,0.0
+Rico Lewis,ricolewis,DF,Manchester City,0,8.0
+Stephen Mfuni,stephenmfuni,DF,Manchester City,0,0.0
+Reigan Heskey,reiganheskey,FW,Manchester City,0,0.0
+Altay Bayındır,altaybayindir,GK,Manchester United,0,5.4
+Diogo Dalot,diogodalot,DF,Manchester United,1,27.45
+Noussair Mazraoui,noussairmazraoui,DF,Manchester United,0,12.33
+Matthijs de Ligt,matthijsdeligt,DF,Manchester United,1,11.7
+Harry Maguire,harrymaguire,DF,Manchester United,1,18.18
+Lisandro Martínez,lisandromartinez,DF,Manchester United,0,13.05
+Mason Mount,masonmount,MF,Manchester United,3,13.77
+Bruno Fernandes,brunofernandes,MF,Manchester United,9,31.5
+Matheus Cunha,matheuscunha,FW,Manchester United,10,27.18
+Joshua Zirkzee,joshuazirkzee,FW,Manchester United,2,9.63
+Tyrell Malacia,tyrellmalacia,DF,Manchester United,0,0.81
+Patrick Dorgu,patrickdorgu,DF,Manchester United,4,16.47
+Leny Yoro,lenyyoro,DF,Manchester United,0,19.98
+Amad Diallo,amaddiallo,FW,Manchester United,2,25.65
+Casemiro,casemiro,MF,Manchester United,9,29.97
+Bryan Mbeumo,bryanmbeumo,FW,Manchester United,11,28.44
+Luke Shaw,lukeshaw,DF,Manchester United,1,34.2
+André Onana,andreonana,GK,Manchester United,0,0.0
+Manuel Ugarte,manuelugarte,MF,Manchester United,0,10.98
+Ayden Heaven,aydenheaven,DF,Manchester United,0,11.52
+Benjamin Šeško,benjaminsesko,FW,Manchester United,11,18.81
+Senne Lammens,sennelammens,GK,Manchester United,0,28.8
+Chido Obi,chidoobi,FW,Manchester United,0,0.0
+Tyler Fredricson,tylerfredricson,DF,Manchester United,0,0.27
+Diego León,diegoleon,DF,Manchester United,0,0.0
+Kobbie Mainoo,kobbiemainoo,MF,Manchester United,1,17.64
+Jack Fletcher,jackfletcher,MF,Manchester United,0,0.81
+Tyler Fletcher,tylerfletcher,MF,Manchester United,0,0.54
+Toby Collyer,tobycollyer,MF,Manchester United,0,0.0
+Jack Moorhouse,jackmoorhouse,MF,Manchester United,0,0.0
+Shea Lacey,shealacey,FW,Manchester United,0,0.81
+Bendito Mantato,benditomantato,FW,Manchester United,0,0.27
+Godwill Kukonki,godwillkukonki,DF,Manchester United,0,0.0
+Jim Thwaites,jimthwaites,MF,Manchester United,0,0.0
+Nick Pope,nickpope,GK,Newcastle United,0,24.3
+Kieran Trippier,kierantrippier,DF,Newcastle United,0,17.01
+Lewis Hall,lewishall,DF,Newcastle United,1,23.22
+Sven Botman,svenbotman,DF,Newcastle United,1,19.98
+Fabian Schär,fabianschar,DF,Newcastle United,0,11.25
+Joelinton,joelinton,MF,Newcastle United,2,21.78
+Sandro Tonali,sandrotonali,MF,Newcastle United,0,28.98
+Yoane Wissa,yoanewissa,FW,Newcastle United,1,7.65
+Anthony Gordon,anthonygordon,MF,Newcastle United,6,22.14
+Harvey Barnes,harveybarnes,MF,Newcastle United,7,21.96
+Malick Thiaw,malickthiaw,DF,Newcastle United,4,30.24
+Emil Krafth,emilkrafth,DF,Newcastle United,0,0.9
+William Osula,williamosula,FW,Newcastle United,7,11.52
+Anthony Elanga,anthonyelanga,MF,Newcastle United,0,17.46
+Tino Livramento,tinolivramento,DF,Newcastle United,0,13.41
+Jacob Murphy,jacobmurphy,MF,Newcastle United,3,21.78
+Nick Woltemade,nickwoltemade,FW,Newcastle United,8,24.03
+Joe Willock,joewillock,MF,Newcastle United,0,12.78
+Aaron Ramsdale,aaronramsdale,GK,Newcastle United,0,10.17
+Dan Burn,danburn,DF,Newcastle United,1,23.58
+Alex Murphy,alexmurphy,DF,Newcastle United,0,0.54
+Bruno Guimarães,brunoguimaraes,MF,Newcastle United,9,24.84
+Jacob Ramsey,jacobramsey,MF,Newcastle United,2,17.01
+Leo Shahar,leoshahar,DF,Newcastle United,0,0.0
+Sean Neave,seanneave,FW,Newcastle United,0,0.27
+Lewis Miley,lewismiley,MF,Newcastle United,1,15.66
+Jamaal Lascelles,jamaallascelles,DF,Newcastle United,0,0.54
+Neco Williams,necowilliams,DF,Nottingham Forest,2,32.67
+Morato,morato,DF,Nottingham Forest,1,14.49
+Murillo,murillo,DF,Nottingham Forest,1,22.5
+Ibrahim Sangaré,ibrahimsangare,MF,Nottingham Forest,2,23.31
+Callum Hudson-Odoi,callumhudsonodoi,FW,Nottingham Forest,3,21.33
+Elliot Anderson,elliotanderson,MF,Nottingham Forest,4,33.57
+Taiwo Awoniyi,taiwoawoniyi,FW,Nottingham Forest,4,6.48
+Morgan Gibbs-White,morgangibbswhite,MF,Nottingham Forest,15,32.04
+Chris Wood,chriswood,FW,Nottingham Forest,3,11.88
+John Victor,johnvictor,GK,Nottingham Forest,0,4.5
+Dan Ndoye,danndoye,FW,Nottingham Forest,1,15.3
+Nicolás Domínguez,nicolasdominguez,MF,Nottingham Forest,1,18.0
+Angus Gunn,angusgunn,GK,Nottingham Forest,0,0.27
+Igor Jesus,igorjesus,FW,Nottingham Forest,6,27.63
+Lorenzo Lucca,lorenzolucca,FW,Nottingham Forest,1,1.71
+Omari Hutchinson,omarihutchinson,FW,Nottingham Forest,1,18.45
+Ryan Yates,ryanyates,MF,Nottingham Forest,0,7.2
+Jair Cunha,jaircunha,DF,Nottingham Forest,0,6.21
+James McAtee,jamesmcatee,MF,Nottingham Forest,0,5.04
+Luca Netz,lucanetz,DF,Nottingham Forest,0,3.78
+Matz Sels,matzsels,GK,Nottingham Forest,0,27.27
+Stefan Ortega,stefanortega,GK,Nottingham Forest,0,2.7
+Dilane Bakwa,dilanebakwa,FW,Nottingham Forest,0,7.56
+Willy Boly,willyboly,DF,Nottingham Forest,0,0.0
+Nikola Milenković,nikolamilenkovic,DF,Nottingham Forest,0,33.57
+Ola Aina,olaaina,DF,Nottingham Forest,0,16.2
+Nicolò Savona,nicolosavona,DF,Nottingham Forest,2,10.71
+Zach Abbott,zachabbott,DF,Nottingham Forest,0,2.07
+Jimmy Sinclair,jimmysinclair,DF,Nottingham Forest,0,0.0
+Douglas Luiz,douglasluiz,MF,Nottingham Forest,0,5.04
+Oleksandr Zinchenko,oleksandrzinchenko,DF,Nottingham Forest,0,3.87
+Arnaud Kalimuendo,arnaudkalimuendo,FW,Nottingham Forest,0,2.43
+Jota Silva,jotasilva,FW,Nottingham Forest,0,0.27
+Dennis Cirkin,denniscirkin,DF,Sunderland,0,4.05
+Daniel Ballard,danielballard,DF,Sunderland,2,22.95
+Lutsharel Geertruida,lutsharelgeertruida,DF,Sunderland,0,18.27
+Chemsdine Talbi,chemsdinetalbi,FW,Sunderland,4,17.64
+Brian Brobbey,brianbrobbey,FW,Sunderland,7,22.23
+Nilson Angulo,nilsonangulo,FW,Sunderland,0,5.31
+Chris Rigg,chrisrigg,MF,Sunderland,1,11.79
+Eliezer Mayenda,eliezermayenda,FW,Sunderland,2,10.44
+Luke O'Nien,lukeonien,DF,Sunderland,0,6.39
+Romaine Mundle,romainemundle,FW,Sunderland,0,5.04
+Omar Alderete,omaralderete,DF,Sunderland,1,29.07
+Reinildo Mandava,reinildomandava,DF,Sunderland,0,21.24
+Wilson Isidor,wilsonisidor,FW,Sunderland,6,15.57
+Habib Diarra,habibdiarra,MF,Sunderland,2,14.85
+Nordi Mukiele,nordimukiele,DF,Sunderland,3,28.8
+Robin Roefs,robinroefs,GK,Sunderland,0,31.5
+Bertrand Traoré,bertrandtraore,FW,Sunderland,1,8.91
+Noah Sadiki,noahsadiki,MF,Sunderland,0,29.7
+Enzo Le Fée,enzolefee,MF,Sunderland,5,30.51
+Milan Aleksić,milanaleksic,MF,Sunderland,0,0.0
+Melker Ellborg,melkerellborg,GK,Sunderland,0,2.7
+Trai Hume,traihume,DF,Sunderland,2,31.68
+Granit Xhaka,granitxhaka,MF,Sunderland,1,29.34
+Jocelin Ta Bi,jocelintabi,FW,Sunderland,0,0.9
+Harrison Jones,harrisonjones,MF,Sunderland,0,0.0
+Jenson Jones,jensonjones,DF,Sunderland,0,0.0
+Anthony Patterson,anthonypatterson,GK,Sunderland,0,0.0
+Niall Huggins,niallhuggins,DF,Sunderland,0,0.0
+Dan Neil,danneil,MF,Sunderland,0,0.81
+Jenson Seelt,jensonseelt,DF,Sunderland,0,1.17
+Simon Adingra,simonadingra,FW,Sunderland,1,9.45
+Arthur Masuaku,arthurmasuaku,DF,Sunderland,0,2.07
+Marc Guiu,marcguiu,FW,Sunderland,0,0.54
+Patrick Roberts,patrickroberts,FW,Sunderland,0,0.27
+Guglielmo Vicario,guglielmovicario,GK,Tottenham Hotspur,0,27.9
+Radu Drăgușin,radudragusin,DF,Tottenham Hotspur,0,5.85
+Kevin Danso,kevindanso,DF,Tottenham Hotspur,0,17.19
+João Palhinha,joaopalhinha,MF,Tottenham Hotspur,5,23.4
+Xavi Simons,xavisimons,FW,Tottenham Hotspur,2,19.53
+Yves Bissouma,yvesbissouma,MF,Tottenham Hotspur,0,7.38
+Richarlison,richarlison,FW,Tottenham Hotspur,11,21.24
+James Maddison,jamesmaddison,MF,Tottenham Hotspur,0,0.81
+Mathys Tel,mathystel,FW,Tottenham Hotspur,4,16.56
+Destiny Udogie,destinyudogie,DF,Tottenham Hotspur,0,14.22
+Archie Gray,archiegray,MF,Tottenham Hotspur,2,17.82
+Lucas Bergvall,lucasbergvall,MF,Tottenham Hotspur,1,13.14
+Cristian Romero,cristianromero,DF,Tottenham Hotspur,4,20.07
+Dominic Solanke,dominicsolanke,FW,Tottenham Hotspur,3,10.98
+Mohammed Kudus,mohammedkudus,MF,Tottenham Hotspur,2,17.1
+Conor Gallagher,conorgallagher,MF,Tottenham Hotspur,1,13.14
+Pedro Porro,pedroporro,DF,Tottenham Hotspur,1,28.44
+Djed Spence,djedspence,DF,Tottenham Hotspur,0,22.59
+Wilson Odobert,wilsonodobert,FW,Tottenham Hotspur,0,12.78
+Pape Matar Sarr,papematarsarr,MF,Tottenham Hotspur,2,15.21
+Rodrigo Bentancur,rodrigobentancur,MF,Tottenham Hotspur,1,21.51
+Antonín Kinský,antoninkinsky,GK,Tottenham Hotspur,0,6.3
+Ben Davies,bendavies,DF,Tottenham Hotspur,1,2.07
+Micky van de Ven,mickyvandeven,DF,Tottenham Hotspur,4,31.5
+Souza,souza,DF,Tottenham Hotspur,0,2.34
+Randal Kolo Muani,randalkolomuani,FW,Tottenham Hotspur,1,21.33
+Dane Scarlett,danescarlett,FW,Tottenham Hotspur,0,0.54
+Callum Olusesi,callumolusesi,MF,Tottenham Hotspur,0,0.27
+Jun'ai Byfield,junaibyfield,DF,Tottenham Hotspur,0,0.27
+Lucá Williams-Barnett,lucawilliamsbarnett,MF,Tottenham Hotspur,0,0.0
+James Rowswell,jamesrowswell,DF,Tottenham Hotspur,0,0.27
+Brennan Johnson,brennanjohnson,FW,Tottenham Hotspur,2,8.1
+Mads Hermansen,madshermansen,GK,West Ham United,0,16.2
+Kyle Walker-Peters,kylewalkerpeters,DF,West Ham United,1,15.66
+Maximilian Kilman,maximiliankilman,DF,West Ham United,0,16.38
+Axel Disasi,axeldisasi,DF,West Ham United,0,12.6
+Crysencio Summerville,crysenciosummerville,FW,West Ham United,5,26.64
+Callum Wilson,callumwilson,FW,West Ham United,7,15.57
+Taty Castellanos,tatycastellanos,FW,West Ham United,0,15.57
+El Hadji Malick Diouf,elhadjimalickdiouf,DF,West Ham United,0,27.54
+Konstantinos Mavropanos,konstantinosmavropanos,DF,West Ham United,3,25.38
+Adama Traoré,adamatraore,FW,West Ham United,0,2.43
+Mateus Fernandes,mateusfernandes,MF,West Ham United,3,31.77
+Pablo,pablo,FW,West Ham United,0,10.08
+Jarrod Bowen,jarrodbowen,FW,West Ham United,9,34.2
+Keiber Lamadrid,keiberlamadrid,MF,West Ham United,0,0.0
+Alphonse Areola,alphonseareola,GK,West Ham United,0,18.0
+Jean-Clair Todibo,jeanclairtodibo,DF,West Ham United,0,20.07
+Soungoutou Magassa,soungoutoumagassa,MF,West Ham United,1,12.87
+Tomáš Souček,tomassoucek,MF,West Ham United,5,24.57
+Aaron Wan-Bissaka,aaronwanbissaka,DF,West Ham United,0,21.24
+Oliver Scarles,oliverscarles,DF,West Ham United,0,9.18
+Freddie Potts,freddiepotts,MF,West Ham United,0,13.5
+Finlay Herrick,finlayherrick,GK,West Ham United,0,0.0
+Mohamadou Kanté,mohamadoukante,MF,West Ham United,0,2.97
+Lewis Orford,lewisorford,MF,West Ham United,0,0.0
+Ezra Mayers,ezramayers,DF,West Ham United,0,1.62
+Nayef Aguerd,nayefaguerd,DF,West Ham United,0,1.8
+Lucas Paquetá,lucaspaqueta,MF,West Ham United,4,15.3
+Luis Guilherme,luisguilherme,FW,West Ham United,0,1.98
+Guido Rodríguez,guidorodriguez,MF,West Ham United,0,2.88
+Andy Irving,andyirving,MF,West Ham United,0,3.15
+Igor Julio,igorjulio,DF,West Ham United,0,1.71
+James Ward-Prowse,jameswardprowse,MF,West Ham United,0,4.5
+Niclas Füllkrug,niclasfullkrug,FW,West Ham United,0,6.21
+George Earthy,georgeearthy,MF,West Ham United,0,0.27
+Callum Marshall,callummarshall,FW,West Ham United,0,0.54
+José Sá,josesa,GK,Wolverhampton Wanderers,0,20.7
+Matt Doherty,mattdoherty,DF,Wolverhampton Wanderers,0,9.9
+Hugo Bueno,hugobueno,DF,Wolverhampton Wanderers,1,23.13
+Santiago Bueno,santiagobueno,DF,Wolverhampton Wanderers,3,25.47
+David Møller Wolfe,davidmollerwolfe,DF,Wolverhampton Wanderers,0,12.87
+André,andre,MF,Wolverhampton Wanderers,1,28.35
+João Gomes,joaogomes,MF,Wolverhampton Wanderers,1,29.61
+Adam Armstrong,adamarmstrong,FW,Wolverhampton Wanderers,2,12.6
+Hwang Hee-chan,hwangheechan,FW,Wolverhampton Wanderers,2,18.36
+Tolu Arokodare,toluarokodare,FW,Wolverhampton Wanderers,3,17.1
+Yerson Mosquera,yersonmosquera,DF,Wolverhampton Wanderers,0,22.41
+Pedro Lima,pedrolima,DF,Wolverhampton Wanderers,0,4.32
+Rodrigo Gomes,rodrigogomes,MF,Wolverhampton Wanderers,3,11.61
+Toti Gomes,totigomes,DF,Wolverhampton Wanderers,0,15.84
+Dan Bentley,danbentley,GK,Wolverhampton Wanderers,0,2.7
+Jean‐Ricner Bellegarde,jeanricnerbellegarde,MF,Wolverhampton Wanderers,1,16.47
+Sam Johnstone,samjohnstone,GK,Wolverhampton Wanderers,0,10.8
+Mateus Mané,mateusmane,FW,Wolverhampton Wanderers,3,19.26
+Ladislav Krejčí,ladislavkrejci,MF,Wolverhampton Wanderers,2,24.57
+Jackson Tchatchoua,jacksontchatchoua,DF,Wolverhampton Wanderers,0,20.34
+Angel Gomes,angelgomes,MF,Wolverhampton Wanderers,0,6.75
+Jerome Abbey,jeromeabbey,MF,Wolverhampton Wanderers,0,0.27
+Tom Edozie,tomedozie,FW,Wolverhampton Wanderers,1,0.81
+Jørgen Strand Larsen,jorgenstrandlarsen,FW,Wolverhampton Wanderers,1,14.76
+Jhon Arias,jhonarias,FW,Wolverhampton Wanderers,1,15.03
+Emmanuel Agbadou,emmanuelagbadou,DF,Wolverhampton Wanderers,0,11.34
+Marshall Munetsi,marshallmunetsi,MF,Wolverhampton Wanderers,1,9.18
+Saša Kalajdžić,sasakalajdzic,MF,Wolverhampton Wanderers,0,0.27
+Tawanda Chirewa,tawandachirewa,MF,Wolverhampton Wanderers,0,0.54
+Ki-Jana Hoever,kijanahoever,DF,Wolverhampton Wanderers,0,5.94
+Fer López,ferlopez,MF,Wolverhampton Wanderers,0,3.69

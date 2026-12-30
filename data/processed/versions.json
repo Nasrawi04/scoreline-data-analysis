@@ -1,0 +1,54 @@
+{
+ "train": 4180,
+ "test": 2833,
+ "models": [
+  {
+   "model": "Same chances every match",
+   "log_loss": 1.0738,
+   "right": 0.433,
+   "gap": 0.0867,
+   "low": 0.0716,
+   "high": 0.1015
+  },
+  {
+   "model": "Version 1",
+   "log_loss": 0.9871,
+   "right": 0.524,
+   "gap": 0.0,
+   "low": 0.0,
+   "high": 0.0
+  },
+  {
+   "model": "Logistic regression, without version 1",
+   "log_loss": 0.9939,
+   "right": 0.525,
+   "gap": 0.0067,
+   "low": 0.0016,
+   "high": 0.0119
+  },
+  {
+   "model": "Gradient boosting, without version 1",
+   "log_loss": 0.9971,
+   "right": 0.527,
+   "gap": 0.01,
+   "low": 0.0037,
+   "high": 0.016
+  },
+  {
+   "model": "Logistic regression, with version 1",
+   "log_loss": 0.9906,
+   "right": 0.523,
+   "gap": 0.0034,
+   "low": -0.0001,
+   "high": 0.0067
+  },
+  {
+   "model": "Gradient boosting, with version 1",
+   "log_loss": 0.9928,
+   "right": 0.523,
+   "gap": 0.0056,
+   "low": 0.0002,
+   "high": 0.0106
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.DS_Store
+data/raw/
+# Only for me: never on GitHub or the website
+data/processed/check.json
