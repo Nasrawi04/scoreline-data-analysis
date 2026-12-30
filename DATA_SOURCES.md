@@ -3,7 +3,7 @@
 | Source | Used for | Terms | Checked |
 |---|---|---|---|
 | [openfootball/england](https://github.com/openfootball/england) | Premier League and Championship results from 2005/06, and goalscorers for 2025/26 | CC0, public domain | 2026-12-30 |
-| Wikipedia: [2026–27 Premier League](https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League) and the 20 club season pages | This season's results, dates, goalscorers, starts and substitute appearances. To test the scorers: the same pages as they stood on 8 November 2026, and last season's pages | CC BY-SA 4.0: credit and share alike | 2026-12-30 |
+| Wikipedia: [2026–27 Premier League](https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League) and the 20 club season pages | This season's results, dates, goalscorers, starts and substitute appearances. Comparing a club page before and after a match shows who started it. To test the scorers: the same pages as they stood on 8 November 2026, and last season's pages | CC BY-SA 4.0: credit and share alike | 2026-12-30 |
 
 **Not used**
 - football-data.co.uk and Fantasy Premier League data: their terms don't clearly allow this. So there are no shots, expected goals, minutes or betting odds here.

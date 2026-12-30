@@ -3,6 +3,7 @@ Settings are chosen by predicting 21 August to 7 November from last season. The 
 import json
 import numpy as np, pandas as pd
 from build import OUT, RAW, SEASON
+from lineups import remember
 from squads import all_squads, key
 
 LAST, CUT = "2025-26", "2026-11-08"
@@ -45,6 +46,7 @@ def squads_now():
         bad = [c for c in played.index if c not in x.index or x.covered[c] < played[c] or (x.subs[c] and abs(x.starts[c] - 11 * x.covered[c]) > 6)]
         if bad: print("squad tables with a problem, kept the last good ones:", bad); q = pd.concat([q[~q.club.isin(bad)], old[old.club.isin(bad)]], ignore_index=True)
         assert len(bad) <= 6, "too many squad tables have a problem"
+    remember(q)
     q["gone"] = q.gone.astype(bool); q = q.sort_values(["club", "key"], kind="stable", ignore_index=True); q.drop(columns="rate", errors="ignore").round(3).to_csv(keep, index=False); q["rate"] = rates(q, last, usual(last), SETTINGS["worth"], SETTINGS["last"]); return q
 
 def poisson_loss(y, mu): mu = np.maximum(mu, 1e-6); return float((mu - y * np.log(mu)).sum())

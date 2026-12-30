@@ -29,11 +29,12 @@ def past_predictions(d):
 if __name__ == "__main__":
     d = load(); now = d[(d.season == d.season.max()) & (d.tier == 1)].sort_values("match_date"); done = now[now.home_goals.notna()]; clubs = sorted(set(now.home)); today = max(pd.Timestamp(dt.date.today()), done.match_date.max()); day = (today - pd.Timestamp("2000-01-01")).days
     r = Ratings(d, day, **SETTINGS); usual, q = usual_goals(r, d), squads_now(); g = pd.read_csv(OUT / "goals.csv"); g = g[g.season == d.season.max()].copy(); minute = g.minute.astype(str).str.extract(r"(\d+)")[0].astype(int); g["part"] = ((minute - 1) // 15).clip(0, 5); at = {c: i for i, c in enumerate(clubs)}; rows = []
+    lines = json.load(open(OUT / "lineups.json")) if (OUT / "lineups.json").exists() else {}   # who started each club's latest match
     for c in clubs:
         t = done[(done.home == c) | (done.away == c)]; x = record(t, c); a, b = r.club(c); mine = g[(g.home == c) | (g.away == c)]; x["last"] = [[l[0], at[l[1]], *l[2:]] for l in x["last"]]
         squad = q[(q.club == c) & ~q.gone & (q.full > 0) & (q.position != "GK")].sort_values("rate", ascending=False)
         rows.append(dict(name=c, short=SHORT.get(c, c), code=CODE.get(c, re.sub(r"[^A-Z]", "", c.upper())[:3]), attack=round(float(a), 5), defence=round(float(b), 5), usual=round(usual[c], 4), **x, scored_at=[int(((mine.side == c) & (mine.part == k)).sum()) for k in range(6)], conceded_at=[int(((mine.side != c) & (mine.part == k)).sum()) for k in range(6)],
-                         squad=[[p.player, p.position, round(p.rate, 3), int(p.goals), int(p.starts), int(p.subs)] for p in squad.itertuples()], total=bool(q[q.club == c].subs.sum() == 0), covered=int(q[q.club == c].covered.iloc[0])))
+                         squad=[[p.player, p.position, round(p.rate, 3), int(p.goals), int(p.starts), int(p.subs)] for p in squad.itertuples()], total=bool(q[q.club == c].subs.sum() == 0), keeper=q[(q.club == c) & (q.position == "GK")].sort_values("starts").player.iloc[-1], **({"lineup": {k: lines[c][k] for k in ("n", "gk", "ten")}} if "ten" in lines.get(c, {}) else {}), covered=int(q[q.club == c].covered.iloc[0])))
     top = sorted(range(20), key=lambda i: (-(rows[i]["all"][1] * 3 + rows[i]["all"][2]), rows[i]["all"][5] - rows[i]["all"][4], -rows[i]["all"][4])); [rows[i].update(place=k + 1) for k, i in enumerate(top)]
     met = {}; old = d[(d.tier == 1) & d.home_goals.notna() & d.home.isin(clubs) & d.away.isin(clubs)].sort_values("match_date")
     for m in old.itertuples(): met.setdefault("-".join(map(str, sorted((at[m.home], at[m.away])))), []).append([str(m.match_date.date()), at[m.home], int(m.home_goals), int(m.away_goals)])
