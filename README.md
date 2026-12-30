@@ -14,12 +14,12 @@ A data analysis project with Python, a Poisson model, machine learning and D3. I
 ## The website
 **[Open it](https://nasrawi04.github.io/scoreline-data-analysis/)**
 
-![One simulated match between Ipswich and Chelsea](docs/site-match.jpg)
+![The match centre for Ipswich v Chelsea, with one simulated match](docs/site-match.jpg)
 
-- **Match:** the winner, each half, every score, and what is most likely to happen. Play one made-up match, or save the prediction as a picture.
-- **Teams:** averages, form, when goals come and past meetings.
-- **Scorers:** set who starts when the line-ups come out.
-- **Record:** every prediction is saved before kick-off and set against what happened.
+- **Matches:** every fixture of the season. Each has the chance of a win or draw, each half, every score, who scores first, form and past meetings. Play one made-up match, or save the prediction as a picture.
+- **Table, teams, players and stats:** worked out from every result and goal of the season.
+- **Line-ups:** set who starts when they come out, and the scorer chances change.
+- **Accuracy:** every prediction is saved before kick-off and set against what happened.
 
 The page does the prediction maths itself. `src/check_engine.js` checks that it agrees with Python on all 380 possible matches.
 
@@ -32,6 +32,8 @@ Each week from 2019/20 on was predicted from earlier matches only. The settings 
 | Gradient boosting, with form, Elo, rest days and the Poisson model's chances | 0.993 | 52% |
 | Logistic regression, with the same | 0.991 | 52% |
 | **Poisson model (used)** | **0.987** | **52%** |
+
+**First goal:** on 553 matches from 2025/26 on, it named the first team to score (or no goals) 60% of the time. Always saying the home side gets 52%.
 
 **Scorers:** using only what was known on 7 November 2026, it estimated goals for the 419 players who played after that, given how much each one played. It beat using position alone (loss 1.046 against 1.105).
 
@@ -52,7 +54,7 @@ python -m venv .venv && .venv/bin/pip install -r requirements.txt
 ```bash
 python -m http.server 8102 -d site
 ```
-The tests are `src/evaluate.py`, `src/classify.py` and `src/scorers.py`. The last one first needs `src/fetch.py --test`.
+The tests are `src/evaluate.py`, `src/classify.py`, `src/first_goal.py` and `src/scorers.py`. The last one first needs `src/fetch.py --test`.
 
 ## Limits
 - It only knows results and goals. Injuries, line-ups, transfers and new managers aren't in it.
