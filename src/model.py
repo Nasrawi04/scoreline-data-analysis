@@ -48,6 +48,10 @@ def grid(lh, la, rho=0.0, n=11):
     g[:, 0, 0] *= 1 - lh * la * rho; g[:, 0, 1] *= 1 + lh * rho; g[:, 1, 0] *= 1 + la * rho; g[:, 1, 1] *= 1 - rho
     return g / g.sum((1, 2), keepdims=True)
 
+def rounded(lh, la):
+    """The score to show: each side's expected goals, rounded. The single likeliest score is right a little more often, but it is nearly always 0, 1 or 2 goals too few."""
+    return np.floor(np.asarray(lh) + .5).astype(int), np.floor(np.asarray(la) + .5).astype(int)
+
 def outcome(g):
     n = g.shape[1]; low = np.tril(np.ones((n, n)), -1); return np.stack([(g * low).sum((1, 2)), np.trace(g, axis1=1, axis2=2), (g * low.T).sum((1, 2))], 1)
 

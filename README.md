@@ -6,7 +6,7 @@ A data analysis project with Python, a Poisson model, machine learning and D3. I
 
 1. **It gets 52% of results right.** Always picking the home side gets 43%. Tested on 2,833 matches it had never seen.
 2. **Its chances can be trusted.** When it said about 65%, it happened 66% of the time.
-3. **Exact scores are mostly luck.** Its favourite score was right 12% of the time, barely better than always saying 1-1.
+3. **Exact scores are mostly luck.** Its predicted score was exactly right 11% of the time, about the same as always saying 1-1.
 4. **The simple model won.** Logistic regression and gradient boosting didn't beat it, so they aren't used.
 
 ![A pitch marked out as a grid of scores, with 1,000 simulated matches dropped onto it](docs/site.jpg)
@@ -41,6 +41,7 @@ Each week from 2019/20 on was predicted from earlier matches only. The settings 
 ## How it works
 - **Ratings:** each club has an attack and a defence rating, from five years of results in the top two divisions. A match from 300 days ago counts half.
 - **Goals:** the ratings and home advantage give expected goals, and a Poisson model with a small low-score correction (Dixon-Coles) gives the chance of every score.
+- **Predicted score:** each side's expected goals, rounded. Until 30 December 2026 it was the single likeliest score, but that said 1-1 in 62% of test matches and showed 1.9 goals a match when there were really 2.9. Rounding shows 2.8, points to the right result 49% of the time instead of 41%, and gets about as many exact scores (11.2% against 11.6%).
 - **Promoted clubs** are rated on their second-division results, adjusted for the gap between the divisions.
 - **Scorers:** a player's rate mixes this season, last season and what is usual for his position.
 - **Daily update:** [GitHub Actions](.github/workflows/update.yml) gets new results, saves predictions for the coming matches, and publishes the site. A match waits until its sources agree and every goal has a scorer.

@@ -15,7 +15,7 @@ const Engine = (() => {
   function match(d, h, a) {
     const [x, y] = expected(d, h, a), s = d.share, r = d.rho, g = grid(x, y, r), t = x + y, any = 1 - Math.exp(-t);
     const scores = []; g.forEach((row, i) => row.forEach((p, j) => scores.push([i, j, p]))); scores.sort((p, q) => q[2] - p[2]);
-    return { x, y, g, scores, result: outcome(g), first: outcome(grid(x * s, y * s, 0)), second: outcome(grid(x * (1 - s), y * (1 - s), 0)), more: outcome(grid(t * s, t * (1 - s), 0)),
+    return { x, y, g, scores, call: [x, y].map(v => Math.floor(v + .5)), result: outcome(g), first: outcome(grid(x * s, y * s, 0)), second: outcome(grid(x * (1 - s), y * (1 - s), 0)), more: outcome(grid(t * s, t * (1 - s), 0)),
       over15: add(g, (i, j) => i + j > 1), over25: add(g, (i, j) => i + j > 2), over35: add(g, (i, j) => i + j > 3), both: add(g, (i, j) => i && j), clean_home: add(g, (i, j) => !j), clean_away: add(g, (i, j) => !i),
       opener: [x / t * any, y / t * any], early: 1 - Math.exp(-t * s) };
   }

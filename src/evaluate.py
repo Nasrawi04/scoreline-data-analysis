@@ -27,6 +27,7 @@ if __name__ == "__main__":
         b = o.mean(); rows.append((k, binary(np.full(len(y), b), y), binary(p[k], y), max(y.mean(), 1 - y.mean()), ((p[k] > .5) == y).mean(), p[k].mean().round(3), y.mean().round(3)))
     s = pd.DataFrame(rows, columns=["what", "same_every_match", "model", "usual_right", "model_right", "model_says", "really"]); print(len(t), "matches, first-half share", round(share, 3)); print(s.round(4).to_string())
     top = g.reshape(len(g), -1).argmax(1); print("exact score right", ((top // 11 == h) & (top % 11 == a)).mean().round(3), "always 1-1", ((h == 1) & (a == 1)).mean().round(3))
+    for name, (u, v) in {"likeliest": (top // 11, top % 11), "rounded": rounded(t.xh, t.xa)}.items(): print(f"score shown, {name}: exact {((u == h) & (v == a)).mean():.3f}, right winner {(result(u, v) == three['result'][0]).mean():.3f}, says 1-1 {((u == 1) & (v == 1)).mean():.3f}, goals {(u + v).mean():.2f} against {(h + a).mean():.2f} real")
     q = pd.DataFrame({"p": p["result"].ravel(), "y": np.eye(3)[three["result"][0]].ravel()}); q["bin"] = (q.p * 10).astype(int); q = q.groupby("bin").agg(said=("p", "mean"), happened=("y", "mean"), n=("y", "size")); print(q.round(3).to_string()); q.to_csv(OUT / "test_calibration.csv", index=False)
     print(t.assign(l=-np.log(p["result"][np.arange(len(t)), three["result"][0]])).groupby("season").l.mean().round(4).to_dict())
     up = {s: set(d.home[(d.season == s) & (d.tier == 1)]) - set(d.home[(d.season == q) & (d.tier == 1)]) for q, s in zip(sorted(d.season.unique()), sorted(d.season.unique())[1:])}

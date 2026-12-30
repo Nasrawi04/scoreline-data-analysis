@@ -22,7 +22,7 @@ def main(first, last):
         for m in t.itertuples():
             xh, xa = r.expected(m.home, m.away); p, g = all_chances([xh], [xa], share); order = np.argsort(-g[0].ravel())[:6]; f = lambda v: [round(float(x), 3) for x in np.atleast_1d(v[0])]
             men = {c: [[x.player, round(1 - float(np.exp(-x.rate * .9 * e / usual[c])), 3)] for x in q[(q.club == c) & ~q.gone & (q.starts >= q.covered * .3)].sort_values("rate", ascending=False).head(8).itertuples()] for c, e in ((m.home, xh), (m.away, xa))}
-            out.append(dict(home=m.home, away=m.away, expected_goals=[round(float(xh), 2), round(float(xa), 2)], likely_scores=[[f"{i // 11}-{i % 11}", round(float(g[0].ravel()[i]), 3)] for i in order], **{k: f(v) for k, v in p.items()}, scorers_if_they_start=men))
+            out.append(dict(home=m.home, away=m.away, expected_goals=[round(float(xh), 2), round(float(xa), 2)], predicted_score="-".join(str(int(v)) for v in rounded(xh, xa)), likely_scores=[[f"{i // 11}-{i % 11}", round(float(g[0].ravel()[i]), 3)] for i in order], **{k: f(v) for k, v in p.items()}, scorers_if_they_start=men))
         file.parent.mkdir(exist_ok=True); file.write_text(json.dumps(dict(made=now.isoformat(timespec="seconds"), data_to=str(d[(d.tier == 1) & d.home_goals.notna()].match_date.max().date()), first_half_share=round(share, 3), matches=out), indent=1, ensure_ascii=False))
         for x in out: print(day.date(), x["home"], x["away"], x["expected_goals"], x["result"], x["likely_scores"][:2])
 

@@ -23,7 +23,7 @@ def past_predictions(d):
         for m in s["matches"]:
             r = d[(d.season == d.season.max()) & (d.tier == 1) & (d.home == m["home"]) & (d.away == m["away"])].iloc[0]; done = pd.notna(r.home_goals)
             if r.match_date != day: continue   # moved to another day, where it gets a new prediction
-            out.append(dict(date=str(day.date()), made=s["made"], home=m["home"], away=m["away"], chance=m["result"], goals=m["expected_goals"], score=m["likely_scores"][0], real=[int(r.home_goals), int(r.away_goals)] if done else None))
+            out.append(dict(date=str(day.date()), made=s["made"], home=m["home"], away=m["away"], chance=m["result"], goals=m["expected_goals"], score=m["likely_scores"][0], **({"call": m["predicted_score"]} if "predicted_score" in m else {}), real=[int(r.home_goals), int(r.away_goals)] if done else None))
     return out
 
 if __name__ == "__main__":
