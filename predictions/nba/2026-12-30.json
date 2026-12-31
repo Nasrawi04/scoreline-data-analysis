@@ -1,0 +1,66 @@
+{
+ "made": "2026-12-31T00:13:40+00:00",
+ "data_to": "2026-12-29",
+ "games": [
+  {
+   "id": 21718392,
+   "tip": "2026-12-31T00:30:00.000Z",
+   "home": "Toronto Raptors",
+   "away": "Washington Wizards",
+   "home_win": 0.67,
+   "expected_points": [
+    114.5,
+    108.2
+   ],
+   "predicted_score": "115-108"
+  },
+  {
+   "id": 21718393,
+   "tip": "2026-12-31T01:00:00.000Z",
+   "home": "Chicago Bulls",
+   "away": "Boston Celtics",
+   "home_win": 0.255,
+   "expected_points": [
+    107.3,
+    116.7
+   ],
+   "predicted_score": "107-117"
+  },
+  {
+   "id": 21718394,
+   "tip": "2026-12-31T02:00:00.000Z",
+   "home": "Phoenix Suns",
+   "away": "Philadelphia 76ers",
+   "home_win": 0.597,
+   "expected_points": [
+    111.6,
+    108.1
+   ],
+   "predicted_score": "112-108"
+  },
+  {
+   "id": 21718395,
+   "tip": "2026-12-31T02:00:00.000Z",
+   "home": "Utah Jazz",
+   "away": "New York Knicks",
+   "home_win": 0.413,
+   "expected_points": [
+    109.4,
+    112.6
+   ],
+   "predicted_score": "109-113"
+  },
+  {
+   "id": 21718396,
+   "tip": "2026-12-31T03:00:00.000Z",
+   "home": "Golden State Warriors",
+   "away": "Houston Rockets",
+   "home_win": 0.413,
+   "expected_points": [
+    109.9,
+    113.1
+   ],
+   "predicted_score": "110-113"
+  }
+ ]
+}

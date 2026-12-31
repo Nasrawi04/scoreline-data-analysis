@@ -1,0 +1,150 @@
+{
+ "made": "2026-12-31T00:13:14+00:00",
+ "data_to": "2026-12-30",
+ "first_half_share": 0.45,
+ "matches": [
+  {
+   "home": "Leeds United",
+   "away": "Everton",
+   "expected_goals": [
+    1.4,
+    0.82
+   ],
+   "predicted_score": "1-1",
+   "likely_scores": [
+    [
+     "1-0",
+     0.147
+    ],
+    [
+     "1-1",
+     0.13
+    ],
+    [
+     "0-0",
+     0.113
+    ],
+    [
+     "2-0",
+     0.107
+    ],
+    [
+     "2-1",
+     0.087
+    ],
+    [
+     "0-1",
+     0.084
+    ]
+   ],
+   "result": [
+    0.502,
+    0.284,
+    0.215
+   ],
+   "first": [
+    0.359,
+    0.458,
+    0.183
+   ],
+   "second": [
+    0.397,
+    0.406,
+    0.196
+   ],
+   "more": [
+    0.301,
+    0.287,
+    0.412
+   ],
+   "over15": [
+    0.656
+   ],
+   "over25": [
+    0.383
+   ],
+   "over35": [
+    0.185
+   ],
+   "both": [
+    0.427
+   ],
+   "clean_home": [
+    0.44
+   ],
+   "clean_away": [
+    0.246
+   ],
+   "scorers_if_they_start": {
+    "Leeds United": [
+     [
+      "Dominic Calvert-Lewin",
+      0.35
+     ],
+     [
+      "Noah Okafor",
+      0.275
+     ],
+     [
+      "Harry Wilson",
+      0.208
+     ],
+     [
+      "Sean Longstaff",
+      0.136
+     ],
+     [
+      "Anton Stach",
+      0.132
+     ],
+     [
+      "Ao Tanaka",
+      0.072
+     ],
+     [
+      "James Justin",
+      0.06
+     ],
+     [
+      "Ethan Ampadu",
+      0.044
+     ]
+    ],
+    "Everton": [
+     [
+      "Thierno Barry",
+      0.21
+     ],
+     [
+      "Kiernan Dewsbury-Hall",
+      0.142
+     ],
+     [
+      "Tyler Dibling",
+      0.123
+     ],
+     [
+      "Tyrique George",
+      0.112
+     ],
+     [
+      "Jack Grealish",
+      0.1
+     ],
+     [
+      "Harrison Armstrong",
+      0.056
+     ],
+     [
+      "Merlin Röhl",
+      0.051
+     ],
+     [
+      "Hayden Hackney",
+      0.051
+     ]
+    ]
+   }
+  }
+ ]
+}
