@@ -49,8 +49,15 @@ def grid(lh, la, rho=0.0, n=11):
     return g / g.sum((1, 2), keepdims=True)
 
 def rounded(lh, la):
-    """The score to show: each side's expected goals, rounded. The single likeliest score is right a little more often, but it is nearly always 0, 1 or 2 goals too few."""
+    """Each side's expected goals, rounded. Shown as the score on 1 January 2027."""
     return np.floor(np.asarray(lh) + .5).astype(int), np.floor(np.asarray(la) + .5).astype(int)
+
+CLEAR = .4   # a side with more than this chance of winning never gets a draw as its score
+def shown(lh, la, g):
+    """The score to show: expected goals, rounded. If that is a draw but one side is the clear favourite, its likeliest win is shown instead."""
+    h, a = rounded(np.atleast_1d(lh), np.atleast_1d(la)); p = outcome(g); n = g.shape[1]; i, j = np.indices((n, n)); home = p[:, 0] >= p[:, 2]
+    best = (g * np.where(home[:, None, None], i > j, i < j)).reshape(len(g), -1).argmax(1); fix = (h == a) & (np.maximum(p[:, 0], p[:, 2]) > CLEAR)
+    return np.where(fix, best // n, h), np.where(fix, best % n, a)
 
 def outcome(g):
     n = g.shape[1]; low = np.tril(np.ones((n, n)), -1); return np.stack([(g * low).sum((1, 2)), np.trace(g, axis1=1, axis2=2), (g * low.T).sum((1, 2))], 1)
