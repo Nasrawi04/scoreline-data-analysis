@@ -1,0 +1,31 @@
+name,short,code,conf
+Atlanta Hawks,Hawks,ATL,East
+Boston Celtics,Celtics,BOS,East
+Brooklyn Nets,Nets,BKN,East
+Charlotte Hornets,Hornets,CHA,East
+Chicago Bulls,Bulls,CHI,East
+Cleveland Cavaliers,Cavaliers,CLE,East
+Dallas Mavericks,Mavericks,DAL,West
+Denver Nuggets,Nuggets,DEN,West
+Detroit Pistons,Pistons,DET,East
+Golden State Warriors,Warriors,GSW,West
+Houston Rockets,Rockets,HOU,West
+Indiana Pacers,Pacers,IND,East
+LA Clippers,Clippers,LAC,West
+Los Angeles Lakers,Lakers,LAL,West
+Memphis Grizzlies,Grizzlies,MEM,West
+Miami Heat,Heat,MIA,East
+Milwaukee Bucks,Bucks,MIL,East
+Minnesota Timberwolves,Timberwolves,MIN,West
+New Orleans Pelicans,Pelicans,NOP,West
+New York Knicks,Knicks,NYK,East
+Oklahoma City Thunder,Thunder,OKC,West
+Orlando Magic,Magic,ORL,East
+Philadelphia 76ers,76ers,PHI,East
+Phoenix Suns,Suns,PHX,West
+Portland Trail Blazers,Trail Blazers,POR,West
+Sacramento Kings,Kings,SAC,West
+San Antonio Spurs,Spurs,SAS,West
+Toronto Raptors,Raptors,TOR,East
+Utah Jazz,Jazz,UTA,West
+Washington Wizards,Wizards,WAS,East

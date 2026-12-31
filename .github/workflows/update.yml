@@ -29,6 +29,8 @@ jobs:
           cache: pip
       - name: Get results and predict
         if: github.event_name != 'push'
+        env:
+          NBA_KEY: ${{ secrets.NBA_KEY }}
         run: pip install -q -r requirements.txt && python src/update.py
       - name: Save what changed
         if: github.event_name != 'push'
