@@ -1,9 +1,8 @@
-# Twice a day: get new results, save predictions, publish the site. If a step fails, the site stays as it was and GitHub sends an email.
+# Every 3 hours, because GitHub can start a run hours late or skip it: get new results, save predictions, publish the site. If a step fails, the site stays as it was and GitHub sends an email.
 name: Update Scoreline
 on:
   schedule:
-    - cron: "17 5 * * *"
-    - cron: "17 9 * * *"
+    - cron: "17 */3 * * *"
   workflow_dispatch:
   push:
     branches: [main]
