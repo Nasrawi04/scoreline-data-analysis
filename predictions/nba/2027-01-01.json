@@ -1,0 +1,78 @@
+{
+ "made": "2027-01-01T11:09:00+00:00",
+ "data_to": "2026-12-31",
+ "games": [
+  {
+   "id": 21718407,
+   "tip": "2027-01-01T22:00:00.000Z",
+   "home": "Washington Wizards",
+   "away": "San Antonio Spurs",
+   "home_win": 0.206,
+   "expected_points": [
+    103.0,
+    114.7
+   ],
+   "predicted_score": "103-115"
+  },
+  {
+   "id": 21718408,
+   "tip": "2027-01-02T00:30:00.000Z",
+   "home": "Detroit Pistons",
+   "away": "Orlando Magic",
+   "home_win": 0.637,
+   "expected_points": [
+    107.6,
+    102.6
+   ],
+   "predicted_score": "108-103"
+  },
+  {
+   "id": 21718409,
+   "tip": "2027-01-02T00:30:00.000Z",
+   "home": "Toronto Raptors",
+   "away": "LA Clippers",
+   "home_win": 0.726,
+   "expected_points": [
+    114.3,
+    105.7
+   ],
+   "predicted_score": "114-106"
+  },
+  {
+   "id": 21718410,
+   "tip": "2027-01-02T01:00:00.000Z",
+   "home": "Milwaukee Bucks",
+   "away": "Philadelphia 76ers",
+   "home_win": 0.283,
+   "expected_points": [
+    108.6,
+    116.9
+   ],
+   "predicted_score": "109-117"
+  },
+  {
+   "id": 21718411,
+   "tip": "2027-01-02T01:30:00.000Z",
+   "home": "Houston Rockets",
+   "away": "Dallas Mavericks",
+   "home_win": 0.635,
+   "expected_points": [
+    116.1,
+    111.2
+   ],
+   "predicted_score": "116-111"
+  },
+  {
+   "id": 21718412,
+   "tip": "2027-01-02T02:30:00.000Z",
+   "home": "Utah Jazz",
+   "away": "Boston Celtics",
+   "home_win": 0.223,
+   "expected_points": [
+    107.9,
+    118.9
+   ],
+   "predicted_score": "108-119"
+  }
+ ]
+}
