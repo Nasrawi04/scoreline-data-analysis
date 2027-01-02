@@ -1,0 +1,126 @@
+{
+ "made": "2027-01-02T10:26:58+00:00",
+ "data_to": "2027-01-01",
+ "games": [
+  {
+   "id": 21718413,
+   "tip": "2027-01-02T18:00:00.000Z",
+   "home": "Charlotte Hornets",
+   "away": "Cleveland Cavaliers",
+   "home_win": 0.585,
+   "expected_points": [
+    114.0,
+    110.9
+   ],
+   "predicted_score": "114-111"
+  },
+  {
+   "id": 21718415,
+   "tip": "2027-01-02T22:00:00.000Z",
+   "home": "Denver Nuggets",
+   "away": "New York Knicks",
+   "home_win": 0.627,
+   "expected_points": [
+    113.4,
+    108.8
+   ],
+   "predicted_score": "113-109"
+  },
+  {
+   "id": 21718416,
+   "tip": "2027-01-03T00:00:00.000Z",
+   "home": "Indiana Pacers",
+   "away": "Minnesota Timberwolves",
+   "home_win": 0.473,
+   "expected_points": [
+    112.6,
+    113.6
+   ],
+   "predicted_score": "113-114"
+  },
+  {
+   "id": 21718417,
+   "tip": "2027-01-03T00:00:00.000Z",
+   "home": "New Orleans Pelicans",
+   "away": "Miami Heat",
+   "home_win": 0.429,
+   "expected_points": [
+    116.0,
+    118.6
+   ],
+   "predicted_score": "116-119"
+  },
+  {
+   "id": 21718418,
+   "tip": "2027-01-03T00:30:00.000Z",
+   "home": "Atlanta Hawks",
+   "away": "Dallas Mavericks",
+   "home_win": 0.561,
+   "expected_points": [
+    114.1,
+    111.9
+   ],
+   "predicted_score": "114-112"
+  },
+  {
+   "id": 21718420,
+   "tip": "2027-01-03T01:00:00.000Z",
+   "home": "Chicago Bulls",
+   "away": "Los Angeles Lakers",
+   "home_win": 0.454,
+   "expected_points": [
+    115.5,
+    117.1
+   ],
+   "predicted_score": "115-117"
+  },
+  {
+   "id": 21718421,
+   "tip": "2027-01-03T01:00:00.000Z",
+   "home": "Oklahoma City Thunder",
+   "away": "Utah Jazz",
+   "home_win": 0.785,
+   "expected_points": [
+    120.1,
+    108.8
+   ],
+   "predicted_score": "120-109"
+  },
+  {
+   "id": 21718422,
+   "tip": "2027-01-03T01:30:00.000Z",
+   "home": "Golden State Warriors",
+   "away": "Brooklyn Nets",
+   "home_win": 0.597,
+   "expected_points": [
+    113.6,
+    110.1
+   ],
+   "predicted_score": "114-110"
+  },
+  {
+   "id": 21718423,
+   "tip": "2027-01-03T02:00:00.000Z",
+   "home": "Phoenix Suns",
+   "away": "Sacramento Kings",
+   "home_win": 0.835,
+   "expected_points": [
+    119.7,
+    105.8
+   ],
+   "predicted_score": "120-106"
+  },
+  {
+   "id": 21718424,
+   "tip": "2027-01-03T03:00:00.000Z",
+   "home": "Portland Trail Blazers",
+   "away": "Boston Celtics",
+   "home_win": 0.37,
+   "expected_points": [
+    105.9,
+    110.6
+   ],
+   "predicted_score": "106-111"
+  }
+ ]
+}

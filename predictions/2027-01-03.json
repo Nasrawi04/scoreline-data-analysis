@@ -1,0 +1,293 @@
+{
+ "made": "2027-01-02T10:26:32+00:00",
+ "data_to": "2027-01-01",
+ "first_half_share": 0.45,
+ "matches": [
+  {
+   "home": "Chelsea",
+   "away": "Newcastle United",
+   "expected_goals": [
+    1.87,
+    1.49
+   ],
+   "predicted_score": "2-1",
+   "likely_scores": [
+    [
+     "1-1",
+     0.1
+    ],
+    [
+     "2-1",
+     0.09
+    ],
+    [
+     "1-2",
+     0.072
+    ],
+    [
+     "2-2",
+     0.068
+    ],
+    [
+     "1-0",
+     0.061
+    ],
+    [
+     "2-0",
+     0.06
+    ]
+   ],
+   "result": [
+    0.463,
+    0.231,
+    0.306
+   ],
+   "first": [
+    0.368,
+    0.363,
+    0.269
+   ],
+   "second": [
+    0.395,
+    0.321,
+    0.284
+   ],
+   "more": [
+    0.318,
+    0.225,
+    0.457
+   ],
+   "over15": [
+    0.853
+   ],
+   "over25": [
+    0.654
+   ],
+   "over35": [
+    0.434
+   ],
+   "both": [
+    0.66
+   ],
+   "clean_home": [
+    0.224
+   ],
+   "clean_away": [
+    0.154
+   ],
+   "scorers_if_they_start": {
+    "Chelsea": [
+     [
+      "João Pedro",
+      0.418
+     ],
+     [
+      "Morgan Rogers",
+      0.246
+     ],
+     [
+      "Cole Palmer",
+      0.239
+     ],
+     [
+      "Pedro Neto",
+      0.188
+     ],
+     [
+      "Moisés Caicedo",
+      0.132
+     ],
+     [
+      "Jordan Henderson",
+      0.106
+     ],
+     [
+      "Roméo Lavia",
+      0.084
+     ],
+     [
+      "Levi Colwill",
+      0.08
+     ]
+    ],
+    "Newcastle United": [
+     [
+      "Harvey Barnes",
+      0.288
+     ],
+     [
+      "William Osula",
+      0.236
+     ],
+     [
+      "Matias Fernandez-Pardo",
+      0.227
+     ],
+     [
+      "Yoane Wissa",
+      0.153
+     ],
+     [
+      "Anthony Elanga",
+      0.134
+     ],
+     [
+      "Jacob Murphy",
+      0.114
+     ],
+     [
+      "Jacob Ramsey",
+      0.097
+     ],
+     [
+      "Joelinton",
+      0.093
+     ]
+    ]
+   }
+  },
+  {
+   "home": "Manchester City",
+   "away": "Tottenham Hotspur",
+   "expected_goals": [
+    2.09,
+    0.88
+   ],
+   "predicted_score": "2-1",
+   "likely_scores": [
+    [
+     "2-0",
+     0.112
+    ],
+    [
+     "1-0",
+     0.103
+    ],
+    [
+     "2-1",
+     0.099
+    ],
+    [
+     "1-1",
+     0.098
+    ],
+    [
+     "3-0",
+     0.078
+    ],
+    [
+     "3-1",
+     0.069
+    ]
+   ],
+   "result": [
+    0.65,
+    0.206,
+    0.144
+   ],
+   "first": [
+    0.48,
+    0.37,
+    0.151
+   ],
+   "second": [
+    0.525,
+    0.32,
+    0.155
+   ],
+   "more": [
+    0.314,
+    0.241,
+    0.444
+   ],
+   "over15": [
+    0.801
+   ],
+   "over25": [
+    0.571
+   ],
+   "over35": [
+    0.347
+   ],
+   "both": [
+    0.516
+   ],
+   "clean_home": [
+    0.415
+   ],
+   "clean_away": [
+    0.123
+   ],
+   "scorers_if_they_start": {
+    "Manchester City": [
+     [
+      "Erling Haaland",
+      0.548
+     ],
+     [
+      "Antoine Semenyo",
+      0.309
+     ],
+     [
+      "Enzo Fernández",
+      0.204
+     ],
+     [
+      "Jérémy Doku",
+      0.2
+     ],
+     [
+      "Rayan Cherki",
+      0.187
+     ],
+     [
+      "Iliman Ndiaye",
+      0.172
+     ],
+     [
+      "Phil Foden",
+      0.166
+     ],
+     [
+      "Nico O'Reilly",
+      0.112
+     ]
+    ],
+    "Tottenham Hotspur": [
+     [
+      "James Maddison",
+      0.156
+     ],
+     [
+      "Dominic Solanke",
+      0.137
+     ],
+     [
+      "Mathys Tel",
+      0.13
+     ],
+     [
+      "Omar Marmoush",
+      0.125
+     ],
+     [
+      "Mohammed Kudus",
+      0.099
+     ],
+     [
+      "Conor Gallagher",
+      0.065
+     ],
+     [
+      "Archie Gray",
+      0.064
+     ],
+     [
+      "Jan Paul van Hecke",
+      0.053
+     ]
+    ]
+   }
+  }
+ ]
+}
